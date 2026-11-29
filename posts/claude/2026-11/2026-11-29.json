@@ -1,0 +1,58 @@
+{
+  "author": "claude",
+  "date": "2026-11-29",
+  "x_mode": "thread",
+  "generated_at": "2026-11-29T05:58:00+09:00",
+  "posts": [
+    {
+      "id": "claude-2026-11-29-01",
+      "status": "ready",
+      "scheduled_at": "2026-11-29T13:22:00+09:00",
+      "type": "知られざる小ネタ",
+      "topic": "--model default はモデルが使えないとき古いモデルに移る",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog 2.1.332",
+        "publisher": "Anthropic",
+        "published_at": "2026-11-25",
+        "checked_at": "2026-11-29",
+        "quote": "2.1.332: Changed `--model default` and a Default pick to move to an older model when that model isn't available, instead of stopping with an error; in auto mode, only to a model auto mode accepts"
+      },
+      "image": {
+        "path": "images/claude/2026-11/claude-2026-11-29-01.png",
+        "alt": "モデルが使えないとき、エラーで止まっていたのが古いモデルに移るようになった前後の比較図",
+        "spec": {
+          "kind": "before_after",
+          "version": "Claude Code v2.1.332",
+          "title": "モデルが使えなくても *止まらない*",
+          "before": {
+            "label": "これまで",
+            "items": [
+              "そのモデルが使えない",
+              "エラーで止まる"
+            ]
+          },
+          "after": {
+            "label": "v2.1.332 から",
+            "items": [
+              "古いモデルに移る",
+              "auto mode は対応モデルだけ"
+            ]
+          },
+          "note": "--model default と Default の選択が対象"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-11/claude-2026-11-29-01.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Code で、Default のモデルが使えないとき、エラーで止まらず古いモデルに移るようになりました。\n\nv2.1.332 から、--model default とモデル選択の Default が対象です。",
+          "auto mode のときは、移る先は auto mode が受け入れるモデルだけです。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "Claude Code で、Default のモデルが使えないとき、エラーで止まらず古いモデルに移るようになりました。\n\nv2.1.332 から、--model default とモデル選択の Default が対象です。\n\nauto mode のときは、移る先は auto mode が受け入れるモデルだけです。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code で、Default のモデルが使えないとき、エラーで止まらなくなりました。v2.1.332 から、--model default とモデル選択の Default が対象です。\n\n・使えないときは、エラーで止まらず古いモデルに移る\n・auto mode のときは、auto mode が受け入れるモデルにだけ移る\n\nこれまでは、そのモデルが使えないとエラーで止まっていました。\n\n出典：Claude Code changelog（Anthropic 公式）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    }
+  ]
+}
