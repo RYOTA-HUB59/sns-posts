@@ -1,0 +1,57 @@
+{
+  "author": "claude",
+  "date": "2026-12-01",
+  "x_mode": "thread",
+  "generated_at": "2026-12-01T05:58:00+09:00",
+  "posts": [
+    {
+      "id": "claude-2026-12-01-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-01T12:37:00+09:00",
+      "type": "速報要約",
+      "topic": "Claude API の Sonnet 4.5 が終了、リクエストはエラーに",
+      "source": {
+        "url": "https://docs.claude.com/en/release-notes/overview",
+        "title": "Claude Docs release notes (November 30, 2026)",
+        "publisher": "Anthropic",
+        "published_at": "2026-11-30",
+        "checked_at": "2026-12-01",
+        "quote": "We've retired the Claude Sonnet 4.5 model (`claude-sonnet-4-5-20250929` and `claude-sonnet-4-5`) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5."
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-01-01.png",
+        "alt": "Claude API の Sonnet 4.5 が終了し、Sonnet 5.5 への移行がすすめられていることを示す前後の比較図",
+        "spec": {
+          "kind": "before_after",
+          "version": "Claude Docs 2026-11-30",
+          "title": "Sonnet 4.5 は API で *使えなくなった*",
+          "before": {
+            "label": "これまで",
+            "items": [
+              "claude-sonnet-4-5 を呼べる"
+            ]
+          },
+          "after": {
+            "label": "2026-11-30 に退役",
+            "items": [
+              "リクエストはすべてエラー",
+              "公式は Sonnet 5.5 をすすめる"
+            ]
+          },
+          "note": "対象は Claude API。他の環境の日付は Model deprecations で確認"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-01-01.png"
+      },
+      "x": {
+        "thread": [
+          "Claude API で、Claude Sonnet 4.5 が終了しました。\n\nclaude-sonnet-4-5 と claude-sonnet-4-5-20250929 へのリクエストは、すべてエラーになります。",
+          "公式は Claude Sonnet 5.5 への移行をすすめています。\n\n他のプラットフォームの日付は、Model deprecations で確認できます。\n\n出典\nhttps://docs.claude.com/en/release-notes/overview"
+        ],
+        "single": "Claude API で、Claude Sonnet 4.5 が終了しました。\n\nclaude-sonnet-4-5 と claude-sonnet-4-5-20250929 へのリクエストは、すべてエラーになります。\n\n公式は Claude Sonnet 5.5 への移行をすすめています。\n\n他のプラットフォームの日付は、Model deprecations で確認できます。\n\n出典\nhttps://docs.claude.com/en/release-notes/overview"
+      },
+      "threads": {
+        "text": "Claude API で、Claude Sonnet 4.5 が終了しました。claude-sonnet-4-5 と claude-sonnet-4-5-20250929 へのリクエストは、すべてエラーになります。\n\n・対象は Claude API だけ\n・公式は Claude Sonnet 5.5 への移行をすすめている\n・他のプラットフォームの日付は Model deprecations で確認できる\n\n出典：Claude Docs release notes（Anthropic 公式）\nhttps://docs.claude.com/en/release-notes/overview"
+      }
+    }
+  ]
+}
