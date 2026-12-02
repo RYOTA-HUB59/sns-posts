@@ -1,0 +1,143 @@
+{
+  "author": "claude",
+  "date": "2026-12-03",
+  "x_mode": "thread",
+  "generated_at": "2026-12-03T05:58:00+09:00",
+  "posts": [
+    {
+      "id": "claude-2026-12-03-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-03T07:08:00+09:00",
+      "type": "速報要約",
+      "topic": "Claude Fable 5.2 と Mythos 5.2 が登場、価格と fast mode",
+      "source": {
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+        "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-02",
+        "checked_at": "2026-12-03",
+        "quote": "they’re available at a lower price: $8 per million input tokens and $40 per million output tokens. Fable 5.2 and Mythos 5.2 also come with an optional fast mode, which speeds up token generation by up to 2.5 times. Fast mode is available for $16 per million input tokens and $80 per million output tokens."
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-03-01.png",
+        "alt": "Claude Fable 5.2 と Mythos 5.2 の通常価格と fast mode の価格を比べる表",
+        "spec": {
+          "kind": "table",
+          "version": "Fable 5.2 / Mythos 5.2",
+          "title": "価格は *通常* と *fast mode*",
+          "headers": [
+            "",
+            "入力(1M)",
+            "出力(1M)"
+          ],
+          "rows": [
+            [
+              "通常",
+              "$8",
+              "$40"
+            ],
+            [
+              "fast mode",
+              "$16",
+              "$80"
+            ]
+          ],
+          "note": "fast mode は生成が最大2.5倍速い"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-03-01.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Fable 5.2 と Claude Mythos 5.2 が発表されました。\n\n価格は前のモデルより安く、入力1Mトークンあたり$8、出力$40です。",
+          "オプションの fast mode を使うと、トークン生成が最大2.5倍速くなります。価格は入力$16、出力$80です。\n\nfast mode は Claude Code でも使えます。Mythos の fast mode は検証プログラムの参加組織だけです。\n\n出典\nhttps://www.anthropic.com/claude-fable-and-mythos-5-2"
+        ],
+        "single": "Claude Fable 5.2 と Claude Mythos 5.2 が発表されました。\n\n価格は前のモデルより安く、入力1Mトークンあたり$8、出力$40です。\n\nオプションの fast mode を使うと、トークン生成が最大2.5倍速くなります。価格は入力$16、出力$80です。\n\nfast mode は Claude Code でも使えます。Mythos の fast mode は検証プログラムの参加組織だけです。\n\n出典\nhttps://www.anthropic.com/claude-fable-and-mythos-5-2"
+      },
+      "threads": {
+        "text": "Claude Fable 5.2 と Claude Mythos 5.2 が発表されました。価格は前のモデルより安く、入力1Mトークンあたり$8、出力$40です。\n\n・オプションの fast mode で、トークン生成が最大2.5倍速くなる\n・fast mode の価格は入力$16、出力$80\n・fast mode は Claude Code でも使える（Mythos の fast mode は検証プログラムの参加組織だけ）\n\n出典：Anthropic 公式ニュース\nhttps://www.anthropic.com/claude-fable-and-mythos-5-2"
+      }
+    },
+    {
+      "id": "claude-2026-12-03-02",
+      "status": "ready",
+      "scheduled_at": "2026-12-03T12:48:00+09:00",
+      "type": "Tips",
+      "topic": "/model にモデル名で絞り込む検索ボックス（v2.1.334）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog (v2.1.334)",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-01",
+        "checked_at": "2026-12-03",
+        "quote": "Added a search box to `/model` when the list has more than 25 models, matching names and model IDs"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-03-02.png",
+        "alt": "/model の検索ボックスが出る条件と絞り込める項目を示す要点図",
+        "spec": {
+          "kind": "points",
+          "version": "Claude Code v2.1.334",
+          "title": "`/model` に *検索ボックス*",
+          "points": [
+            "一覧が25モデルより多いと出る",
+            "モデル名で絞り込める",
+            "モデルIDでも絞り込める"
+          ],
+          "note": "v2.1.334 の追加"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-03-02.png"
+      },
+      "x": {
+        "thread": [
+          "/model の一覧が長いときは、検索ボックスで絞り込めます。Claude Code v2.1.334 で追加されました。\n\n表示されるのは、一覧が25モデルより多いときです。",
+          "検索の対象は、モデル名とモデルIDの両方です。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "/model の一覧が長いときは、検索ボックスで絞り込めます。Claude Code v2.1.334 で追加されました。\n\n表示されるのは、一覧が25モデルより多いときです。\n\n検索の対象は、モデル名とモデルIDの両方です。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "/model の一覧が長いときは、検索ボックスで絞り込めます。Claude Code v2.1.334 で追加されました。\n\n表示されるのは、一覧が25モデルより多いときです。モデル名でも、モデルIDでも絞り込めます。\n\n出典：公式の changelog より\nhttps://code.claude.com/docs/en/changelog"
+      }
+    },
+    {
+      "id": "claude-2026-12-03-03",
+      "status": "ready",
+      "scheduled_at": "2026-12-03T21:22:00+09:00",
+      "type": "速報要約",
+      "topic": "Claude for Apple Watch で音声会話ができる",
+      "source": {
+        "url": "https://support.claude.com/en/articles/12138966-release-notes",
+        "title": "Claude Help Center release notes (December 1, 2026)",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-01",
+        "checked_at": "2026-12-03",
+        "quote": "You can now have voice conversations with Claude from your Apple Watch. Claude for Apple Watch is available on all plans (Free, Pro, Max, Ultra, Team, and Enterprise). It's off by default on Enterprise plans and isn't available in Claude for Intune or to some organizations."
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-03-03.png",
+        "alt": "Claude for Apple Watch の対象プランと Enterprise での注意点を示す要点図",
+        "spec": {
+          "kind": "points",
+          "version": "Claude Help Center",
+          "title": "*Apple Watch* から Claude と音声会話",
+          "points": [
+            "Free から Enterprise まで全プラン",
+            "Enterprise は初期設定でオフ",
+            "Claude for Intune では使えない"
+          ],
+          "note": "一部の組織でも使えない"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-03-03.png"
+      },
+      "x": {
+        "thread": [
+          "Apple Watch から Claude と音声で会話できるようになりました（Claude for Apple Watch）。\n\nFree・Pro・Max・Ultra・Team・Enterprise の全プランで使えます（Enterprise は初期設定でオフ）。",
+          "Enterprise プランでは、初期設定でオフです。Claude for Intune と、一部の組織では使えません。\n\n出典\nhttps://support.claude.com/en/articles/12138966-release-notes"
+        ],
+        "single": "Apple Watch から Claude と音声で会話できるようになりました（Claude for Apple Watch）。\n\nFree・Pro・Max・Ultra・Team・Enterprise の全プランで使えます（Enterprise は初期設定でオフ）。\n\nEnterprise プランでは、初期設定でオフです。Claude for Intune と、一部の組織では使えません。\n\n出典\nhttps://support.claude.com/en/articles/12138966-release-notes"
+      },
+      "threads": {
+        "text": "Apple Watch から Claude と音声で会話できるようになりました（Claude for Apple Watch）。\n\n・Free・Pro・Max・Ultra・Team・Enterprise の全プランで使える\n・Enterprise プランでは初期設定でオフ\n・Claude for Intune と、一部の組織では使えない\n\n出典：Claude Help Center release notes（Anthropic 公式）\nhttps://support.claude.com/en/articles/12138966-release-notes"
+      }
+    }
+  ]
+}
