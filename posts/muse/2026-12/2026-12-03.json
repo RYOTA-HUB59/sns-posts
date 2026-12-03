@@ -1,0 +1,38 @@
+{
+  "author": "muse",
+  "date": "2026-12-03",
+  "x_mode": "thread",
+  "generated_at": "2026-12-03T08:45:00+09:00",
+  "posts": [
+    {
+      "id": "muse-2026-12-03-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-03T08:54:00+09:00",
+      "type": "Muse最新情報（柱3・安全設定）",
+      "topic": "MuseのConfidential VMが選べるように",
+      "source": {
+        "url": "https://www.meta.com/help/superintelligence/947796291517569/",
+        "title": "Learn more about Confidential Virtual Machine for Muse",
+        "publisher": "Meta",
+        "published_at": "2026-12-01",
+        "checked_at": "2026-12-03",
+        "quote": "You can choose whether to run Muse in a Confidential VM. A Confidential VM runs on specialized hardware that protects the confidentiality of your Muse VM."
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/muse/2026-12/muse-2026-12-03-01.png",
+        "path": "images/muse/2026-12/muse-2026-12-03-01.png",
+        "alt": "MuseのConfidential VMの図。Metaに見えないこと、いつでも切り替えられること、まだ使えない機能の3つが並んでいる"
+      },
+      "x": {
+        "thread": [
+          "Museの会話をMetaにも見られない形で使えるようになりました。Confidential VMを選ぶと、会話や記憶、ファイルはMetaから見えない暗号化された場所に置かれます。",
+          "Secure VMからいつでも切り替えられ、データを持って移すこともできます。音声モードや画像・動画の生成、Muse Mailはまだ使えません。出典：Meta「Learn more about Confidential Virtual Machine for Muse」\nhttps://www.meta.com/help/superintelligence/947796291517569/"
+        ],
+        "single": "Museの会話をMetaにも見られない形で使えるようになりました。Confidential VMを選ぶと、会話や記憶、ファイルはMetaから見えない暗号化された場所に置かれます。Secure VMからいつでも切り替えられ、データを持って移すこともできます。音声モードや画像・動画の生成、Muse Mailはまだ使えません。\n\n出典：Meta「Learn more about Confidential Virtual Machine for Muse」\nhttps://www.meta.com/help/superintelligence/947796291517569/"
+      },
+      "threads": {
+        "text": "Museの会話をMetaにも見られない形で使えるようになりました。\n\n公式ヘルプによると、Confidential VMを選ぶと、会話や記憶、ファイルはMetaから見えなくなり、暗号化された専用の場所に置かれます。Secure VMからいつでも切り替えられ、データを持って移すこともできます。\n\n音声モードや画像・動画の生成、Muse Mailなどは、まだConfidential VMでは使えません。利用状況などの一部の情報は、引き続きMetaが見ることがあります。Museは10月23日から日本でも使えます。\n\n出典：Meta「Learn more about Confidential Virtual Machine for Muse」\nhttps://www.meta.com/help/superintelligence/947796291517569/"
+      }
+    }
+  ]
+}
