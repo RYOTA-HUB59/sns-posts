@@ -1,0 +1,139 @@
+{
+  "author": "claude",
+  "date": "2026-12-05",
+  "x_mode": "thread",
+  "generated_at": "2026-12-05T05:55:00+09:00",
+  "posts": [
+    {
+      "id": "claude-2026-12-05-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-05T08:07:00+09:00",
+      "type": "Tips",
+      "topic": "/plugin install に git アドレスを直接渡せる（v2.1.337）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-04",
+        "checked_at": "2026-12-05",
+        "quote": "2.1.337: Added `/plugin install <git address>` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-05-01.png",
+        "alt": "/plugin install にアドレスを渡して入れるまでの手順",
+        "spec": {
+          "kind": "steps",
+          "version": "Claude Code v2.1.337",
+          "title": "`/plugin install` に *git アドレス*",
+          "steps": [
+            {
+              "label": "1",
+              "text": "ターミナルで /plugin install"
+            },
+            {
+              "label": "2",
+              "text": "アドレスを入力か貼り付け"
+            },
+            {
+              "label": "3",
+              "text": "入れたらすぐ使える"
+            }
+          ],
+          "note": "git@ / https:// / owner/repo の形"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-05-01.png"
+      },
+      "x": {
+        "thread": [
+          "/plugin install に、git のアドレスを貼るだけでプラグインが入るようになりました（Claude Code v2.1.337）。\n\n入れたらすぐ使えます。",
+          "ターミナルで git@、https://、owner/repo のどれかの形で、入力するか貼り付けます。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "/plugin install に、git のアドレスを貼るだけでプラグインが入るようになりました（Claude Code v2.1.337）。\n\n入れたらすぐ使えます。\n\nターミナルで git@、https://、owner/repo のどれかの形で、入力するか貼り付けます。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code v2.1.337 で、/plugin install に git のアドレスを直接渡せるようになりました。\n\n・ターミナルで使える\n・git@、https://、owner/repo のどれかの形のアドレスを入力するか貼り付ける\n・プラグインを入れて、そのまますぐ使える\n\n出典：Claude Code changelog（v2.1.337）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    },
+    {
+      "id": "claude-2026-12-05-02",
+      "status": "ready",
+      "scheduled_at": "2026-12-05T13:12:00+09:00",
+      "type": "知られざる小ネタ",
+      "topic": "claude mcp add --web でリモート MCP を claude.ai のコネクタに追加（v2.1.335）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-03",
+        "checked_at": "2026-12-05",
+        "quote": "2.1.335: Added `claude mcp add --web` to add a remote MCP server as a claude.ai connector from your terminal, on paid plans"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-05-02.png",
+        "alt": "claude mcp add --web の要点",
+        "spec": {
+          "kind": "points",
+          "version": "Claude Code v2.1.335",
+          "title": "`claude mcp add --web`",
+          "points": [
+            "リモート MCP サーバーを追加",
+            "claude.ai のコネクタとして入る",
+            "ターミナルから操作",
+            "対象は有料プラン"
+          ]
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-05-02.png"
+      },
+      "x": {
+        "thread": [
+          "ターミナルから、リモートの MCP サーバーを claude.ai のコネクタに追加できるようになりました（Claude Code v2.1.335）。\n\nコマンドは claude mcp add --web です。",
+          "対象は有料プランです。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "ターミナルから、リモートの MCP サーバーを claude.ai のコネクタに追加できるようになりました（Claude Code v2.1.335）。\n\nコマンドは claude mcp add --web です。\n\n対象は有料プランです。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code v2.1.335 で、claude mcp add --web が追加されました。\n\n・リモートの MCP サーバーを、claude.ai のコネクタとして追加できる\n・追加はターミナルから行う\n・対象は有料プラン\n\n出典：Claude Code changelog（v2.1.335）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    },
+    {
+      "id": "claude-2026-12-05-03",
+      "status": "ready",
+      "scheduled_at": "2026-12-05T21:41:00+09:00",
+      "type": "速報要約",
+      "topic": "クラウドの定期タスクに One-time と Custom（cron）（v2.1.334）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-03",
+        "checked_at": "2026-12-05",
+        "quote": "2.1.334: [Claude Code on the web] Added One-time and Custom to the frequency menu in the New scheduled task dialog, so a cloud Claude Code task can run once or on a cron schedule"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-05-03.png",
+        "alt": "定期タスクの頻度メニューに加わった2つ",
+        "spec": {
+          "kind": "points",
+          "version": "Claude Code on the web v2.1.334",
+          "title": "定期タスクの頻度に *2つ追加*",
+          "points": [
+            "One-time：1回だけ実行",
+            "Custom：cron で実行"
+          ],
+          "note": "New scheduled task ダイアログ"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-05-03.png"
+      },
+      "x": {
+        "thread": [
+          "クラウドの Claude Code タスクを、1回だけ、または cron の指定で動かせるようになりました（v2.1.334）。\n\nClaude Code on the web の定期タスク作成画面で、頻度に One-time と Custom が選べます。",
+          "cron の指定は Custom を選びます。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "クラウドの Claude Code タスクを、1回だけ、または cron の指定で動かせるようになりました（v2.1.334）。\n\nClaude Code on the web の定期タスク作成画面で、頻度に One-time と Custom が選べます。\n\ncron の指定は Custom を選びます。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code on the web の「New scheduled task」ダイアログで、頻度に One-time と Custom が選べるようになりました（v2.1.334）。\n\n・One-time：クラウドの Claude Code タスクを1回だけ動かす\n・Custom：cron の指定で動かす\n\n出典：Claude Code changelog（v2.1.334）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    }
+  ]
+}
