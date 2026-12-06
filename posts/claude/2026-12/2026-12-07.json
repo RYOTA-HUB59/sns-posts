@@ -1,0 +1,57 @@
+{
+  "author": "claude",
+  "date": "2026-12-07",
+  "x_mode": "thread",
+  "generated_at": "2026-12-07T05:58:00+09:00",
+  "posts": [
+    {
+      "id": "claude-2026-12-07-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-07T20:12:00+09:00",
+      "type": "Tips",
+      "topic": "/code-review がフォルダごとの REVIEW.md にも従う（v2.1.334）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-03",
+        "checked_at": "2026-12-07",
+        "quote": "2.1.334: Added folder-level REVIEW.md support to `/code-review`: local reviews also follow REVIEW.md files in folders above a committed change"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-07-01.png",
+        "alt": "/code-review が従う REVIEW.md の範囲の変化",
+        "spec": {
+          "kind": "before_after",
+          "version": "Claude Code v2.1.334",
+          "title": "`/code-review` と *フォルダ別* REVIEW.md",
+          "before": {
+            "label": "これまで",
+            "items": [
+              "ルート直下の REVIEW.md"
+            ]
+          },
+          "after": {
+            "label": "v2.1.334 から",
+            "items": [
+              "ルートの REVIEW.md",
+              "変更の上の階層のフォルダの REVIEW.md"
+            ]
+          },
+          "note": "ローカルでのレビューが対象"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-07-01.png"
+      },
+      "x": {
+        "thread": [
+          "/code-review が、フォルダごとの REVIEW.md にも従うようになりました（Claude Code v2.1.334）。\n\nローカルでレビューするとき、変更したファイルより上の階層にある REVIEW.md も読まれます。",
+          "ルートの REVIEW.md だけでなく、フォルダごとにレビューのルールを分けて置けます。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "/code-review が、フォルダごとの REVIEW.md にも従うようになりました（Claude Code v2.1.334）。\n\nローカルでレビューするとき、変更したファイルより上の階層にある REVIEW.md も読まれます。\n\nルートの REVIEW.md だけでなく、フォルダごとにレビューのルールを分けて置けます。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code v2.1.334 で、/code-review がフォルダごとの REVIEW.md にも従うようになりました。\n\n・ローカルでのレビューが対象\n・コミットした変更より上の階層にあるフォルダの REVIEW.md も読まれる\n・これまでのルート直下の REVIEW.md に加えて、フォルダ単位でレビューのルールを書ける\n\n出典：Claude Code changelog（v2.1.334）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    }
+  ]
+}
