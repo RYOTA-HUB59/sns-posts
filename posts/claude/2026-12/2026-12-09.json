@@ -1,0 +1,157 @@
+{
+  "author": "claude",
+  "date": "2026-12-09",
+  "x_mode": "thread",
+  "generated_at": "2026-12-09T05:58:00+09:00",
+  "posts": [
+    {
+      "id": "claude-2026-12-09-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-09T07:24:00+09:00",
+      "type": "Tips",
+      "topic": "/plugin install が入力してすぐ入り、開いたセッションにも反映（v2.1.339）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-07",
+        "checked_at": "2026-12-09",
+        "quote": "2.1.339: Changed `/plugin install <name>@<marketplace>` to install at user scope right away when you type it, instead of opening the details screen. Changed open sessions to load newly installed plugins on their own, instead of asking or waiting for `/reload-plugins`"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-09-01.png",
+        "alt": "/plugin install の変更前と後",
+        "spec": {
+          "kind": "before_after",
+          "version": "Claude Code v2.1.339",
+          "title": "`/plugin install` が *すぐ入る*",
+          "before": {
+            "label": "これまで",
+            "items": [
+              "詳細画面が開く",
+              "/reload-plugins を待つ"
+            ]
+          },
+          "after": {
+            "label": "v2.1.339 から",
+            "items": [
+              "入力するとすぐユーザースコープに入る",
+              "開いたセッションが自動で読み込む"
+            ]
+          },
+          "note": "`/plugin install <name>@<marketplace>` の場合"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-09-01.png"
+      },
+      "x": {
+        "thread": [
+          "`/plugin install <name>@<marketplace>` が、入力するとすぐユーザースコープでインストールされるようになりました（Claude Code v2.1.339）。\n\nこれまでのような詳細画面は開きません。",
+          "あわせて、開いているセッションは、新しくインストールしたプラグインを自動で読み込みます。確認を出したり、/reload-plugins を待ったりしません。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "`/plugin install <name>@<marketplace>` が、入力するとすぐユーザースコープでインストールされるようになりました（Claude Code v2.1.339）。\n\nこれまでのような詳細画面は開きません。\n\nあわせて、開いているセッションは、新しくインストールしたプラグインを自動で読み込みます。確認を出したり、/reload-plugins を待ったりしません。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code v2.1.339 で、プラグインのインストールが変わりました。\n\n・`/plugin install <name>@<marketplace>` は、入力するとすぐユーザースコープでインストールされる（詳細画面は開かない）\n・開いているセッションは、新しくインストールしたプラグインを自動で読み込む（確認や /reload-plugins を待たない）\n\n出典：Claude Code changelog（v2.1.339）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    },
+    {
+      "id": "claude-2026-12-09-02",
+      "status": "ready",
+      "scheduled_at": "2026-12-09T12:40:00+09:00",
+      "type": "知られざる小ネタ",
+      "topic": "未送信のメッセージがあると権限の確認と質問は待つ（v2.1.339）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-07",
+        "checked_at": "2026-12-09",
+        "quote": "2.1.339: Changed permission prompts and questions to wait while you have an unsent message: send, clear or stash it (Ctrl+S) to answer"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-09-02.png",
+        "alt": "未送信のメッセージがあるときの対処3つ",
+        "spec": {
+          "kind": "steps",
+          "version": "Claude Code v2.1.339",
+          "title": "未送信のメッセージが *あるとき*",
+          "steps": [
+            {
+              "label": "1",
+              "text": "メッセージを送信する"
+            },
+            {
+              "label": "2",
+              "text": "またはメッセージを消す"
+            },
+            {
+              "label": "3",
+              "text": "または Ctrl+S で退避する"
+            }
+          ],
+          "note": "そのあと、権限の確認や質問に答えられる"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-09-02.png"
+      },
+      "x": {
+        "thread": [
+          "未送信のメッセージがある間、権限の確認や質問は待機するようになりました（Claude Code v2.1.339）。",
+          "答えるには、そのメッセージを送信するか、消すか、Ctrl+S で退避します。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "未送信のメッセージがある間、権限の確認や質問は待機するようになりました（Claude Code v2.1.339）。\n\n答えるには、そのメッセージを送信するか、消すか、Ctrl+S で退避します。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code v2.1.339 で、未送信のメッセージがあるときの権限確認が変わりました。\n\n・権限の確認や質問は、未送信のメッセージがある間は待機する\n・答えるには、メッセージを送信する、消す、または Ctrl+S で退避する\n\n出典：Claude Code changelog（v2.1.339）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    },
+    {
+      "id": "claude-2026-12-09-03",
+      "status": "ready",
+      "scheduled_at": "2026-12-09T21:13:00+09:00",
+      "type": "速報要約",
+      "topic": "auto モードは安全チェックが動かないとき、拒否でなく確認を求める（v2.1.339）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-07",
+        "checked_at": "2026-12-09",
+        "quote": "2.1.339: Changed auto mode to ask you in more cases, instead of refusing, when its safety check can't run: about actions, and about new hosts that sandboxed commands try to reach"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-09-03.png",
+        "alt": "auto モードの変更前と後",
+        "spec": {
+          "kind": "before_after",
+          "version": "Claude Code v2.1.339",
+          "title": "auto モードが *確認する* ように",
+          "before": {
+            "label": "これまで",
+            "items": [
+              "拒否される場面があった"
+            ]
+          },
+          "after": {
+            "label": "v2.1.339 から",
+            "items": [
+              "確認を求める場面が増えた",
+              "対象は操作と、サンドボックスの新しい接続先"
+            ]
+          },
+          "note": "安全チェックが実行できないとき"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-09-03.png"
+      },
+      "x": {
+        "thread": [
+          "auto モードが、安全チェックを実行できないとき、拒否せずに確認を求める場面が増えました（Claude Code v2.1.339）。",
+          "確認の対象は、操作と、サンドボックス内のコマンドが接続しようとする新しいホストです。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "auto モードが、安全チェックを実行できないとき、拒否せずに確認を求める場面が増えました（Claude Code v2.1.339）。\n\n確認の対象は、操作と、サンドボックス内のコマンドが接続しようとする新しいホストです。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code v2.1.339 で、auto モードの動きが変わりました。\n\n・安全チェックを実行できないとき、拒否せずに確認を求める場面が増えた\n・確認の対象は、操作と、サンドボックス内のコマンドが接続しようとする新しいホスト\n\n出典：Claude Code changelog（v2.1.339）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    }
+  ]
+}
