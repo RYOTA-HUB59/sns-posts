@@ -1,0 +1,155 @@
+{
+  "author": "claude",
+  "date": "2026-12-11",
+  "x_mode": "thread",
+  "generated_at": "2026-12-11T05:58:00+09:00",
+  "posts": [
+    {
+      "id": "claude-2026-12-11-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-11T07:38:00+09:00",
+      "type": "速報要約",
+      "topic": "Claude Duet が研究プレビューを終了（Help Center）",
+      "source": {
+        "url": "https://support.claude.com/en/articles/12138966-release-notes",
+        "title": "Claude Help Center release notes",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-10",
+        "checked_at": "2026-12-11",
+        "quote": "Claude Duet is out of research preview. Claude Duet, our proactive agent that checks connected tools like your email and calendar and picks up tasks without waiting to be asked, is out of research preview."
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-11-01.png",
+        "alt": "Claude Duet の変更前と後",
+        "spec": {
+          "kind": "before_after",
+          "version": "Claude Help Center（2026-12-10）",
+          "title": "Claude Duet が *研究プレビュー* でなくなった",
+          "before": {
+            "label": "これまで",
+            "items": [
+              "研究プレビュー"
+            ]
+          },
+          "after": {
+            "label": "2026-12-10 から",
+            "items": [
+              "研究プレビューではなくなった",
+              "頼まれる前にタスクを進める"
+            ]
+          },
+          "note": "Claude の先回りするエージェント"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-11-01.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Duet が研究プレビューではなくなりました（Claude Help Center のリリースノート、2026-12-10）。",
+          "Claude Duet は、メールやカレンダーなどの接続したツールを確認し、頼まれるのを待たずにタスクを進めるエージェントです。\n\n出典\nhttps://support.claude.com/en/articles/12138966-release-notes"
+        ],
+        "single": "Claude Duet が研究プレビューではなくなりました（Claude Help Center のリリースノート、2026-12-10）。\n\nClaude Duet は、メールやカレンダーなどの接続したツールを確認し、頼まれるのを待たずにタスクを進めるエージェントです。\n\n出典\nhttps://support.claude.com/en/articles/12138966-release-notes"
+      },
+      "threads": {
+        "text": "Claude Duet が研究プレビューではなくなりました（2026-12-10）。\n\n・Claude Duet は、先回りして動くエージェント\n・メールやカレンダーなど、接続したツールを確認する\n・頼まれるのを待たずに、タスクを進める\n\n出典：Claude Help Center リリースノート\nhttps://support.claude.com/en/articles/12138966-release-notes"
+      }
+    },
+    {
+      "id": "claude-2026-12-11-02",
+      "status": "ready",
+      "scheduled_at": "2026-12-11T13:07:00+09:00",
+      "type": "知られざる小ネタ",
+      "topic": "sandbox のコマンドは保存済みログインを既定で読まない（v2.1.341）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-09",
+        "checked_at": "2026-12-11",
+        "quote": "2.1.341: Changed sandboxed commands to no longer read saved SSH, cloud and similar logins by default; allow one with `sandbox.filesystem.allowRead`, or all with `sandbox.credentials.preset` set to `\"none\"`"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-11-02.png",
+        "alt": "sandbox の保存済みログインの変更前と後",
+        "spec": {
+          "kind": "before_after",
+          "version": "Claude Code v2.1.341",
+          "title": "sandbox が保存済みログインを *読まない*",
+          "before": {
+            "label": "これまで",
+            "items": [
+              "ログインを読めた"
+            ]
+          },
+          "after": {
+            "label": "v2.1.341 から",
+            "items": [
+              "既定では読まない",
+              "許可は allowRead で"
+            ]
+          },
+          "note": "すべて許可：`sandbox.credentials.preset` を `\"none\"`"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-11-02.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Code v2.1.341 から、sandbox 内のコマンドは、保存済みの SSH やクラウドなどのログインを既定では読まなくなりました。",
+          "1つだけ許可するなら sandbox.filesystem.allowRead、すべて許可するなら sandbox.credentials.preset を \"none\" にします。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "Claude Code v2.1.341 から、sandbox 内のコマンドは、保存済みの SSH やクラウドなどのログインを既定では読まなくなりました。\n\n1つだけ許可するなら sandbox.filesystem.allowRead、すべて許可するなら sandbox.credentials.preset を \"none\" にします。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code v2.1.341 で、sandbox 内のコマンドの権限が変わりました。\n\n・保存済みの SSH・クラウドなどのログインを、既定では読まない\n・1つ許可：sandbox.filesystem.allowRead\n・すべて許可：sandbox.credentials.preset を \"none\" に\n\n出典：Claude Code changelog（v2.1.341）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    },
+    {
+      "id": "claude-2026-12-11-03",
+      "status": "ready",
+      "scheduled_at": "2026-12-11T21:42:00+09:00",
+      "type": "Tips",
+      "topic": "accept edits モードは mv の前に確認（v2.1.340）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-08",
+        "checked_at": "2026-12-11",
+        "quote": "2.1.340: Changed accept edits mode to ask before every `mv`; headless, background and scheduled runs in that mode now need an allow rule such as `Bash(mv *)`"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-11-03.png",
+        "alt": "accept edits モードの mv の変更前と後",
+        "spec": {
+          "kind": "before_after",
+          "version": "Claude Code v2.1.340",
+          "title": "accept edits が `mv` の前に *確認する*",
+          "before": {
+            "label": "これまで",
+            "items": [
+              "`mv` は毎回は確認されなかった"
+            ]
+          },
+          "after": {
+            "label": "v2.1.340 から",
+            "items": [
+              "`mv` のたびに確認",
+              "自動実行には `Bash(mv *)` などの許可ルール"
+            ]
+          },
+          "note": "headless・バックグラウンド・定期実行も対象"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-11-03.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Code v2.1.340 で、accept edits モードが mv のたびに確認を求めるようになりました。",
+          "headless・バックグラウンド・定期実行では、このモードのまま動かすには Bash(mv *) のような許可ルールが必要です。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "Claude Code v2.1.340 で、accept edits モードが mv のたびに確認を求めるようになりました。\n\nheadless・バックグラウンド・定期実行では、このモードのまま動かすには Bash(mv *) のような許可ルールが必要です。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code v2.1.340 で、accept edits モードの動きが変わりました。\n\n・mv を実行する前に、毎回確認を求める\n・headless・バックグラウンド・定期実行は、Bash(mv *) のような許可ルールが必要\n\n出典：Claude Code changelog（v2.1.340）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    }
+  ]
+}
