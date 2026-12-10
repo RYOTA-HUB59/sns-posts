@@ -1,0 +1,40 @@
+{
+  "author": "muse",
+  "date": "2026-12-11",
+  "x_mode": "thread",
+  "generated_at": "2026-12-11T08:42:00+09:00",
+  "posts": [
+    {
+      "id": "muse-2026-12-11-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-11T11:47:00+09:00",
+      "type": "Muse最新情報（柱2・コネクタ追加）",
+      "topic": "Museに仕事用コネクタ6つが追加",
+      "source": {
+        "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
+        "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
+        "publisher": "Meta Newsroom",
+        "published_at": "2026-12-10",
+        "checked_at": "2026-12-11",
+        "quote": "New business connectors for Xero, Hootsuite, HubSpot, Adobe, Gusto and Zendesk are joining existing tools such as Shopify, Canva and Google Workspace.",
+        "note": "公式ページはオーストラリアでの提供開始の発表で、日本で使えるとは書いていない。本文と図では、日本で使えるとは書かず、国やアカウントで違うことを明記した。"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/muse/2026-12/muse-2026-12-11-01.png",
+        "path": "images/muse/2026-12/muse-2026-12-11-01.png",
+        "alt": "Museに仕事用コネクタが6つ追加された図。新しくつながるツール、情報を1か所に集めること、投稿・送信・支出の前に確認が入ることが並んでいる"
+      },
+      "x": {
+        "thread": [
+          "Museに仕事用のコネクタが新しく加わりました。Adobe、HubSpot、Zendesk、Xero、Hootsuite、Gustoの6つです。",
+          "ShopifyやCanva、Google Workspaceに加えて、業務・お客さん・マーケティングの情報を1か所に集められます。投稿・送信・支出の前には、確認が入ります。",
+          "使えるコネクタは国やアカウントで違うため、設定で確認が必要です。出典：Meta Newsroom（2026年12月10日）\nhttps://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/"
+        ],
+        "single": "Museに仕事用のコネクタが新しく加わりました。Adobe、HubSpot、Zendesk、Xero、Hootsuite、Gustoの6つです。\n\nShopifyやCanva、Google Workspaceに加えて、業務・お客さん・マーケティングの情報を1か所に集められます。投稿・送信・支出の前には、確認が入ります。\n\n使えるコネクタは国やアカウントで違うため、設定で確認が必要です。出典：Meta Newsroom（2026年12月10日）\nhttps://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/"
+      },
+      "threads": {
+        "text": "Museに仕事用のコネクタが新しく加わりました。Adobe、HubSpot、Zendesk、Xero、Hootsuite、Gustoの6つです。\n\nShopifyやCanva、Google Workspaceに加えて、業務・お客さん・マーケティングの情報を1か所に集められます。投稿・送信・支出の前には、確認が入ります。\n\n使えるコネクタは国やアカウントで違うため、設定で確認が必要です。出典：Meta Newsroom（2026年12月10日）\nhttps://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/"
+      }
+    }
+  ]
+}
