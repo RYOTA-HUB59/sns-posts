@@ -1,0 +1,157 @@
+{
+  "author": "claude",
+  "date": "2026-12-12",
+  "x_mode": "thread",
+  "generated_at": "2026-12-12T05:58:00+09:00",
+  "posts": [
+    {
+      "id": "claude-2026-12-12-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-12T07:52:00+09:00",
+      "type": "Tips",
+      "topic": "/workflows で止めた・失敗した workflow を p キーで再開（v2.1.345）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-10",
+        "checked_at": "2026-12-12",
+        "quote": "2.1.345: Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-12-01.png",
+        "alt": "workflows の再開手順",
+        "spec": {
+          "kind": "steps",
+          "version": "Claude Code v2.1.345",
+          "title": "止めた *workflows* を再開する",
+          "steps": [
+            {
+              "label": "1",
+              "text": "`/workflows` を開く"
+            },
+            {
+              "label": "2",
+              "text": "失敗・停止した workflow で `p` を押す"
+            },
+            {
+              "label": "3",
+              "text": "終わったエージェントは再実行されない"
+            }
+          ],
+          "note": "失敗した workflow も、止めた workflow も対象"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-12-01.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Code v2.1.345 で、失敗した、または止めた workflows を再開できるようになりました。",
+          "`/workflows` で `p` キーを押すと再開します。すでに終わったエージェントは、再実行されません。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "Claude Code v2.1.345 で、失敗した、または止めた workflows を再開できるようになりました。\n\n`/workflows` で `p` キーを押すと再開します。すでに終わったエージェントは、再実行されません。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code v2.1.345 で、失敗した、または止めた workflows を再開できるようになりました（2026-12-10）。\n\n・`/workflows` で `p` キーを押す\n・失敗した workflow と、自分で止めた workflow が対象\n・すでに終わったエージェントは、もう一度は動かない\n\n出典：Claude Code changelog\nhttps://code.claude.com/docs/en/changelog"
+      }
+    },
+    {
+      "id": "claude-2026-12-12-02",
+      "status": "ready",
+      "scheduled_at": "2026-12-12T12:41:00+09:00",
+      "type": "知られざる小ネタ",
+      "topic": "/release-notes が /changelog に名前変更（v2.1.345）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-10",
+        "checked_at": "2026-12-12",
+        "quote": "2.1.345: Changed `/release-notes` to `/changelog`, which shows what's new since your last update and can be searched; the old name still works"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-12-02.png",
+        "alt": "/release-notes と /changelog の変更前と後",
+        "spec": {
+          "kind": "before_after",
+          "version": "Claude Code v2.1.345",
+          "title": "`/release-notes` が `/changelog` に",
+          "before": {
+            "label": "これまで",
+            "items": [
+              "`/release-notes`"
+            ]
+          },
+          "after": {
+            "label": "v2.1.345 から",
+            "items": [
+              "`/changelog`",
+              "検索ができる",
+              "古い名前も使える"
+            ]
+          },
+          "note": "前回のアップデート以降の変更を表示"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-12-02.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Code v2.1.345 で、`/release-notes` が `/changelog` に変わりました。古い名前も使えます。",
+          "`/changelog` は、前回のアップデート以降の変更を表示します。`/changelog` は検索もできます。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "Claude Code v2.1.345 で、`/release-notes` が `/changelog` に変わりました。古い名前も使えます。\n\n`/changelog` は、前回のアップデート以降の変更を表示します。`/changelog` は検索もできます。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code v2.1.345 で、`/release-notes` が `/changelog` に変わりました（2026-12-10）。\n\n・新しい名前は `/changelog`\n・前回のアップデート以降の変更を表示する\n・検索ができる\n・古い名前の `/release-notes` も使える\n\n出典：Claude Code changelog\nhttps://code.claude.com/docs/en/changelog"
+      }
+    },
+    {
+      "id": "claude-2026-12-12-03",
+      "status": "ready",
+      "scheduled_at": "2026-12-12T21:23:00+09:00",
+      "type": "速報要約",
+      "topic": "claude mcp get が秘密の値を隠すように（v2.1.346）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-11",
+        "checked_at": "2026-12-12",
+        "quote": "2.1.346: Changed `claude mcp get` to hide secret header and environment values, such as `Authorization` tokens; scripts that read them now get `[REDACTED]`"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-12-03.png",
+        "alt": "claude mcp get の変更前と後",
+        "spec": {
+          "kind": "before_after",
+          "version": "Claude Code v2.1.346",
+          "title": "`claude mcp get` が秘密を *隠す*",
+          "before": {
+            "label": "これまで",
+            "items": [
+              "secret の値も表示"
+            ]
+          },
+          "after": {
+            "label": "v2.1.346 から",
+            "items": [
+              "secret の値は隠れる",
+              "`[REDACTED]` と返る"
+            ]
+          },
+          "note": "対象：`Authorization` などの header と環境変数"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-12-03.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Code v2.1.346 で、`claude mcp get` が秘密の値を隠すようになりました。",
+          "`Authorization` トークンなどの秘密の header と環境変数の値が対象です。この出力を読むスクリプトには `[REDACTED]` が返ります。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "Claude Code v2.1.346 で、`claude mcp get` が秘密の値を隠すようになりました。\n\n`Authorization` トークンなどの秘密の header と環境変数の値が対象です。この出力を読むスクリプトには `[REDACTED]` が返ります。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code v2.1.346 で、`claude mcp get` が秘密の値を隠すようになりました（2026-12-11）。\n\n・対象は、`Authorization` トークンなどの秘密の header と環境変数の値\n・この出力を読むスクリプトには `[REDACTED]` が返る\n\n出典：Claude Code changelog\nhttps://code.claude.com/docs/en/changelog"
+      }
+    }
+  ]
+}
