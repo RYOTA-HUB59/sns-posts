@@ -1,0 +1,131 @@
+{
+  "author": "claude",
+  "date": "2026-12-14",
+  "x_mode": "thread",
+  "generated_at": "2026-12-14T06:00:00+09:00",
+  "posts": [
+    {
+      "id": "claude-2026-12-14-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-14T07:23:00+09:00",
+      "type": "速報要約",
+      "topic": "Claude Cowork の Dispatch が終了、データは期間限定で保存可",
+      "source": {
+        "url": "https://support.claude.com/en/articles/12138966-release-notes",
+        "title": "Claude Help Center release notes",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-11",
+        "checked_at": "2026-12-14",
+        "quote": "Dispatch in Claude Cowork is now retired, and you can still save your Dispatch data from the Claude Desktop app for a limited time."
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-14-01.png",
+        "alt": "Dispatch 終了の要点",
+        "spec": {
+          "kind": "points",
+          "version": "Claude Help Center（2026-12-11）",
+          "title": "*Dispatch* が終了しました",
+          "points": [
+            "Claude Cowork の Dispatch は終了",
+            "データは Claude Desktop アプリで保存できる",
+            "保存できるのは限られた期間だけ"
+          ],
+          "note": "保存できるのは限られた期間だけ"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-14-01.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Cowork の Dispatch が終了しました（2026-12-11 の Help Center リリースノート）。",
+          "Dispatch のデータは、Claude Desktop アプリから、限られた期間だけ保存できます。保存できるのは限られた期間だけです。\n\n出典\nhttps://support.claude.com/en/articles/12138966-release-notes"
+        ],
+        "single": "Claude Cowork の Dispatch が終了しました（2026-12-11 の Help Center リリースノート）。\n\nDispatch のデータは、Claude Desktop アプリから、限られた期間だけ保存できます。保存できるのは限られた期間だけです。\n\n出典\nhttps://support.claude.com/en/articles/12138966-release-notes"
+      },
+      "threads": {
+        "text": "Claude Cowork の Dispatch が終了しました（2026-12-11 のリリースノートより）。\n\n・Dispatch は終了（retired）\n・データは Claude Desktop アプリから保存できる\n・保存できるのは限られた期間だけ\n\n出典：Claude Help Center release notes\nhttps://support.claude.com/en/articles/12138966-release-notes"
+      }
+    },
+    {
+      "id": "claude-2026-12-14-02",
+      "status": "ready",
+      "scheduled_at": "2026-12-14T12:47:00+09:00",
+      "type": "知られざる小ネタ",
+      "topic": "fast mode は利用クレジットを使う、という通知が出る（v2.1.345）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-10",
+        "checked_at": "2026-12-14",
+        "quote": "2.1.345: Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in `/fast`"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-14-02.png",
+        "alt": "fast mode の通知が出る場所",
+        "spec": {
+          "kind": "points",
+          "version": "Claude Code v2.1.345",
+          "title": "*fast mode* の通知が追加",
+          "points": [
+            "fast mode は利用クレジットを使う",
+            "通知は、fast mode がオンのときの起動時に出る",
+            "`/fast` の中にも通知が出る"
+          ],
+          "note": "対象はサブスクライバー"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-14-02.png"
+      },
+      "x": {
+        "thread": [
+          "fast mode は利用クレジットを使う。Claude Code v2.1.345 から、サブスクライバーにその通知が出ます。",
+          "通知が出るのは、fast mode がオンのときの起動時と、`/fast` の中です。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "fast mode は利用クレジットを使う。Claude Code v2.1.345 から、サブスクライバーにその通知が出ます。\n\n通知が出るのは、fast mode がオンのときの起動時と、`/fast` の中です。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "fast mode は利用クレジットを使う。Claude Code v2.1.345 から、サブスクライバーにその通知が出ます（2026-12-10）。\n\n・fast mode は利用クレジットを使う、という通知\n・fast mode がオンのとき、起動時に出る\n・`/fast` の中にも出る\n\n出典：Claude Code changelog\nhttps://code.claude.com/docs/en/changelog"
+      }
+    },
+    {
+      "id": "claude-2026-12-14-03",
+      "status": "ready",
+      "scheduled_at": "2026-12-14T21:38:00+09:00",
+      "type": "速報要約",
+      "topic": "Explore ページで同僚が共有した artifact を探せる（ベータ）",
+      "source": {
+        "url": "https://support.claude.com/en/articles/12138966-release-notes",
+        "title": "Claude Help Center release notes",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-09",
+        "checked_at": "2026-12-14",
+        "quote": "Explore is now in beta: Find and build on artifacts your coworkers share with the new Explore page, now in beta on web and desktop."
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-14-03.png",
+        "alt": "Explore ページの要点",
+        "spec": {
+          "kind": "points",
+          "version": "Claude Help Center（2026-12-09）",
+          "title": "新しい *Explore* ページ（ベータ）",
+          "points": [
+            "同僚が共有した artifact を探せる",
+            "共有された artifact をもとに作り足せる",
+            "Web とデスクトップで、ベータ提供"
+          ],
+          "note": "提供は Web・デスクトップのベータ版"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-14-03.png"
+      },
+      "x": {
+        "thread": [
+          "Claude の Explore ページが、ベータで使えるようになりました（2026-12-09）。同僚が共有した artifact を探せます。",
+          "共有された artifact をもとに、作り足すこともできます。Web とデスクトップで、ベータとして提供されています。\n\n出典\nhttps://support.claude.com/en/articles/12138966-release-notes"
+        ],
+        "single": "Claude の Explore ページが、ベータで使えるようになりました（2026-12-09）。同僚が共有した artifact を探せます。\n\n共有された artifact をもとに、作り足すこともできます。Web とデスクトップで、ベータとして提供されています。\n\n出典\nhttps://support.claude.com/en/articles/12138966-release-notes"
+      },
+      "threads": {
+        "text": "Claude の Explore ページが、ベータで使えるようになりました（2026-12-09）。\n\n・同僚が共有した artifact を探せる\n・共有された artifact をもとに作り足せる\n・Web とデスクトップで、ベータ提供\n\n出典：Claude Help Center release notes\nhttps://support.claude.com/en/articles/12138966-release-notes"
+      }
+    }
+  ]
+}
