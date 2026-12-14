@@ -1,0 +1,130 @@
+{
+  "author": "claude",
+  "date": "2026-12-15",
+  "x_mode": "thread",
+  "generated_at": "2026-12-15T06:00:00+09:00",
+  "posts": [
+    {
+      "id": "claude-2026-12-15-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-15T08:07:00+09:00",
+      "type": "速報要約",
+      "topic": "Claude アプリで自分用のホーム画面ウィジェットを頼める（ベータ）",
+      "source": {
+        "url": "https://support.claude.com/en/articles/12138966-release-notes",
+        "title": "Claude Help Center release notes",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-14",
+        "checked_at": "2026-12-15",
+        "quote": "In the Claude app for iPhone, iPad, and Android, you can now ask Claude for a personal Home Screen widget, in beta on Pro, Max, and Ultra plans."
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-15-01.png",
+        "alt": "ホーム画面ウィジェットの要点",
+        "spec": {
+          "kind": "points",
+          "version": "Claude Help Center（2026-12-14）",
+          "title": "Claude に *ウィジェット* を頼める",
+          "points": [
+            "対象は iPhone・iPad・Android の Claude アプリ",
+            "自分用のホーム画面ウィジェットを頼める",
+            "ベータ版（Pro・Max・Ultra プラン）"
+          ],
+          "note": "Pro・Max・Ultra プランのベータ"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-15-01.png"
+      },
+      "x": {
+        "thread": [
+          "Claude アプリで、自分用のホーム画面ウィジェットを Claude に頼めるようになりました（2026-12-14 の Help Center リリースノート）。",
+          "対象は iPhone・iPad・Android の Claude アプリです。ベータ版で、Pro・Max・Ultra プランで使えます。\n\n出典\nhttps://support.claude.com/en/articles/12138966-release-notes"
+        ],
+        "single": "Claude アプリで、自分用のホーム画面ウィジェットを Claude に頼めるようになりました（2026-12-14 の Help Center リリースノート）。\n\n対象は iPhone・iPad・Android の Claude アプリです。ベータ版で、Pro・Max・Ultra プランで使えます。\n\n出典\nhttps://support.claude.com/en/articles/12138966-release-notes"
+      },
+      "threads": {
+        "text": "Claude アプリで、自分用のホーム画面ウィジェットを Claude に頼めるようになりました（2026-12-14 のリリースノートより）。\n\n・対象は iPhone・iPad・Android の Claude アプリ\n・Claude にウィジェットを頼める\n・ベータ版で、Pro・Max・Ultra プランで使える\n\n出典：Claude Help Center release notes\nhttps://support.claude.com/en/articles/12138966-release-notes"
+      }
+    },
+    {
+      "id": "claude-2026-12-15-02",
+      "status": "ready",
+      "scheduled_at": "2026-12-15T13:21:00+09:00",
+      "type": "Tips",
+      "topic": "自分のチャットを非公開プロジェクトに移せる（ベータ）",
+      "source": {
+        "url": "https://support.claude.com/en/articles/12138966-release-notes",
+        "title": "Claude Help Center release notes",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-14",
+        "checked_at": "2026-12-15",
+        "quote": "You can now move your own chats into your private projects, in beta on Pro, Max, and Ultra plans."
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-15-02.png",
+        "alt": "チャットの移動の要点",
+        "spec": {
+          "kind": "points",
+          "version": "Claude Help Center（2026-12-14）",
+          "title": "チャットを *プロジェクト* に移せる",
+          "points": [
+            "移せるのは自分のチャット",
+            "移し先は自分の非公開プロジェクト",
+            "ベータ版（Pro・Max・Ultra プラン）"
+          ],
+          "note": "Pro・Max・Ultra プランのベータ"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-15-02.png"
+      },
+      "x": {
+        "thread": [
+          "自分のチャットを、自分の非公開プロジェクトに移せるようになりました（2026-12-14 の Help Center リリースノート）。",
+          "ベータ版で、Pro・Max・Ultra プランが対象です。\n\n出典\nhttps://support.claude.com/en/articles/12138966-release-notes"
+        ],
+        "single": "自分のチャットを、自分の非公開プロジェクトに移せるようになりました（2026-12-14 の Help Center リリースノート）。\n\nベータ版で、Pro・Max・Ultra プランが対象です。\n\n出典\nhttps://support.claude.com/en/articles/12138966-release-notes"
+      },
+      "threads": {
+        "text": "自分のチャットを、自分の非公開プロジェクトに移せるようになりました（2026-12-14 のリリースノートより）。\n\n・移せるのは自分のチャット\n・移し先は自分の非公開プロジェクト\n・ベータ版で、Pro・Max・Ultra プランが対象\n\n出典：Claude Help Center release notes\nhttps://support.claude.com/en/articles/12138966-release-notes"
+      }
+    },
+    {
+      "id": "claude-2026-12-15-03",
+      "status": "ready",
+      "scheduled_at": "2026-12-15T21:19:00+09:00",
+      "type": "速報要約",
+      "topic": "VS Code で、端末の出力を貼らずにビルド失敗の理由を Claude に聞ける",
+      "source": {
+        "url": "https://support.claude.com/en/articles/12138966-release-notes",
+        "title": "Claude Help Center release notes",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-13",
+        "checked_at": "2026-12-15",
+        "quote": "You can now ask Claude why a build failed in VS Code without copying the terminal output into your prompt."
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-15-03.png",
+        "alt": "VS Code ターミナル質問の要点",
+        "spec": {
+          "kind": "points",
+          "version": "Claude Help Center（2026-12-13）",
+          "title": "*VS Code* でビルド失敗の理由を聞ける",
+          "points": [
+            "ビルドが失敗した理由を Claude に聞ける",
+            "ターミナルの出力をプロンプトに貼らなくてよい"
+          ],
+          "note": "ターミナル出力のコピーが不要に"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-15-03.png"
+      },
+      "x": {
+        "thread": [
+          "ビルドが失敗した理由を、VS Code で Claude に聞けるようになりました（2026-12-13 の Help Center リリースノート）。",
+          "ターミナルの出力をプロンプトにコピーして貼る必要はありません。\n\n出典\nhttps://support.claude.com/en/articles/12138966-release-notes"
+        ],
+        "single": "ビルドが失敗した理由を、VS Code で Claude に聞けるようになりました（2026-12-13 の Help Center リリースノート）。\n\nターミナルの出力をプロンプトにコピーして貼る必要はありません。\n\n出典\nhttps://support.claude.com/en/articles/12138966-release-notes"
+      },
+      "threads": {
+        "text": "VS Code で、ビルドが失敗した理由を Claude に聞けるようになりました（2026-12-13 のリリースノートより）。\n\n・ビルド失敗の理由を Claude に聞ける\n・ターミナルの出力をプロンプトにコピーしなくてよい\n\n出典：Claude Help Center release notes\nhttps://support.claude.com/en/articles/12138966-release-notes"
+      }
+    }
+  ]
+}
