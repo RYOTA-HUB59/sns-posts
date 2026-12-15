@@ -1,0 +1,158 @@
+{
+  "author": "claude",
+  "date": "2026-12-16",
+  "x_mode": "thread",
+  "generated_at": "2026-12-16T06:00:00+09:00",
+  "posts": [
+    {
+      "id": "claude-2026-12-16-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-16T06:52:00+09:00",
+      "type": "速報要約",
+      "topic": "CLAUDE_CONFIG_DIR を設定すると ~/.claude の指示が読み込まれなくなる（v2.1.347）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-14",
+        "checked_at": "2026-12-16",
+        "quote": "Changed (breaking) `CLAUDE_CONFIG_DIR`: when it's set, `~/.claude` instructions stop loading. To keep them, add `@~/.claude/CLAUDE.md` to its `CLAUDE.md` and link its `rules` to `~/.claude/rules` (v2.1.347)"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-16-01.png",
+        "alt": "CLAUDE_CONFIG_DIR の変更点",
+        "spec": {
+          "kind": "before_after",
+          "version": "Claude Code v2.1.347",
+          "title": "`CLAUDE_CONFIG_DIR` で *~/.claude* が読まれない",
+          "before": {
+            "label": "これまで",
+            "items": [
+              "~/.claude の指示も読み込まれる"
+            ]
+          },
+          "after": {
+            "label": "v2.1.347 から",
+            "items": [
+              "~/.claude の指示は読み込まれない",
+              "残すには CLAUDE.md に追記する",
+              "rules はリンクし直す"
+            ]
+          },
+          "note": "破壊的変更（breaking）"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-16-01.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Code v2.1.347 で、環境変数 CLAUDE_CONFIG_DIR を設定していると、~/.claude の指示が読み込まれなくなりました（破壊的変更）。",
+          "引き続き使いたいときは、CLAUDE_CONFIG_DIR 側の CLAUDE.md に @~/.claude/CLAUDE.md を追記し、rules を ~/.claude/rules へリンクします。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "Claude Code v2.1.347 で、環境変数 CLAUDE_CONFIG_DIR を設定していると、~/.claude の指示が読み込まれなくなりました（破壊的変更）。\n\n引き続き使いたいときは、CLAUDE_CONFIG_DIR 側の CLAUDE.md に @~/.claude/CLAUDE.md を追記し、rules を ~/.claude/rules へリンクします。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code v2.1.347 で、環境変数 CLAUDE_CONFIG_DIR を設定していると、~/.claude の指示が読み込まれなくなりました（破壊的変更）。\n\n・設定すると ~/.claude の指示は読み込まれない\n・残すには、CLAUDE_CONFIG_DIR 側の CLAUDE.md に @~/.claude/CLAUDE.md を追記する\n・rules は ~/.claude/rules へリンクする\n\n出典：Claude Code changelog（v2.1.347）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    },
+    {
+      "id": "claude-2026-12-16-02",
+      "status": "ready",
+      "scheduled_at": "2026-12-16T12:34:00+09:00",
+      "type": "Tips",
+      "topic": "Bash の許可ルールは xargs 経由では効かなくなる（v2.1.347）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-14",
+        "checked_at": "2026-12-16",
+        "quote": "Changed (breaking) Bash allow rules such as `Bash(rm *)` and `Bash(sed *)` to no longer cover those commands when `xargs` runs them: they now ask, or are refused in `claude -p` (v2.1.347)"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-16-02.png",
+        "alt": "xargs と許可ルールの変更点",
+        "spec": {
+          "kind": "before_after",
+          "version": "Claude Code v2.1.347",
+          "title": "`xargs` 経由では *許可ルール* が効かない",
+          "before": {
+            "label": "これまで",
+            "items": [
+              "Bash(rm *) などの許可が xargs 実行にも効く"
+            ]
+          },
+          "after": {
+            "label": "v2.1.347 から",
+            "items": [
+              "xargs が実行する rm・sed は対象外",
+              "確認が出る",
+              "claude -p では拒否される"
+            ]
+          },
+          "note": "破壊的変更（breaking）"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-16-02.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Code v2.1.347 で、Bash(rm *) や Bash(sed *) などの許可ルールは、xargs がそのコマンドを実行する場合には当てはまらなくなりました（破壊的変更）。",
+          "xargs 経由の実行は、確認が出ます。claude -p では拒否されます。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "Claude Code v2.1.347 で、Bash(rm *) や Bash(sed *) などの許可ルールは、xargs がそのコマンドを実行する場合には当てはまらなくなりました（破壊的変更）。\n\nxargs 経由の実行は、確認が出ます。claude -p では拒否されます。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code v2.1.347 で、Bash(rm *) や Bash(sed *) などの許可ルールは、xargs がそのコマンドを実行する場合には当てはまらなくなりました（破壊的変更）。\n\n・xargs 経由の実行は、確認が出る\n・claude -p では拒否される\n\n出典：Claude Code changelog（v2.1.347）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    },
+    {
+      "id": "claude-2026-12-16-03",
+      "status": "ready",
+      "scheduled_at": "2026-12-16T20:41:00+09:00",
+      "type": "知られざる小ネタ",
+      "topic": "auto モードが止めた操作を、その場で許可できるプロンプト（v2.1.347）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-14",
+        "checked_at": "2026-12-16",
+        "quote": "Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press `ctrl+x y` to always allow it or `ctrl+x o` to allow it once (v2.1.347)"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-16-03.png",
+        "alt": "auto モードの許可プロンプト",
+        "spec": {
+          "kind": "table",
+          "version": "Claude Code v2.1.347",
+          "title": "auto モードが止めた操作を *その場で許可*",
+          "headers": [
+            "キー",
+            "動き"
+          ],
+          "rows": [
+            [
+              "ctrl+x y",
+              "いつも許可する"
+            ],
+            [
+              "ctrl+x o",
+              "今回だけ許可する"
+            ]
+          ],
+          "note": "ターミナルのコマンドの場合"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-16-03.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Code v2.1.347 で、auto モードが止めた操作を許可するプロンプトが追加されました。Claude がその操作をせずに止まったときに表示されます。",
+          "ターミナルのコマンドなら、ctrl+x y で「いつも許可」、ctrl+x o で「今回だけ許可」にできます。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "Claude Code v2.1.347 で、auto モードが止めた操作を許可するプロンプトが追加されました。Claude がその操作をせずに止まったときに表示されます。\n\nターミナルのコマンドなら、ctrl+x y で「いつも許可」、ctrl+x o で「今回だけ許可」にできます。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code v2.1.347 で、auto モードが止めた操作を許可するプロンプトが追加されました。Claude がその操作をせずに止まったときに表示されます。\n\n・ctrl+x y：いつも許可する\n・ctrl+x o：今回だけ許可する\n・ターミナルのコマンドの場合\n\n出典：Claude Code changelog（v2.1.347）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    }
+  ]
+}
