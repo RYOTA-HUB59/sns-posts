@@ -1,0 +1,40 @@
+{
+  "author": "muse",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T08:37:00+09:00",
+  "posts": [
+    {
+      "id": "muse-2026-12-16-01",
+      "image": {
+        "alt": "MuseのWindows版アプリが登場した図。入手方法、対応環境、確認してから進む仕組みが並んでいる",
+        "path": "images/muse/2026-12/muse-2026-12-16-01.png",
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/muse/2026-12/muse-2026-12-16-01.png"
+      },
+      "scheduled_at": "2026-12-16T11:53:00+09:00",
+      "source": {
+        "checked_at": "2026-12-16",
+        "note": "Microsoft Storeの公式掲載ページ（発行元Meta）を2026-12-16に直接確認。Release date欄は12/16/2026、Events欄にAvailable on December 15と表示。日本のマーケット（gl=JP）でDownloadボタンが表示され、対応言語にJapanese、OSはWindows 10 version 19041.0 or higher、無料ダウンロードと明記。本文の数字・条件はこのページの表示に基づく。",
+        "published_at": "2026-12-16",
+        "publisher": "Microsoft Store（発行元：Meta）",
+        "quote": "Muse is your personal AI agent that gets things done, always working on what matters to you. Approve actions before they happen. Muse keeps a full activity log, and lets you revoke any connector anytime.",
+        "title": "Muse from Meta - Free download and install on Windows | Microsoft Store",
+        "url": "https://apps.microsoft.com/detail/9ppfk9b2fp5m"
+      },
+      "status": "ready",
+      "threads": {
+        "text": "MuseのWindows版アプリがMicrosoft Storeに出ました。名前は「Muse from Meta」で、無料でダウンロードできます。\n\nWindows 10バージョン19041.0以降に対応し、対応言語には日本語も入っています。日本のMicrosoft Storeでもダウンロード表示を確認しました。\n\n支出・送信・共有は承認なしには進まず、活動ログの確認やコネクタの解除もできます。出典：Microsoft Store（2026年12月16日確認）\nhttps://apps.microsoft.com/detail/9ppfk9b2fp5m"
+      },
+      "topic": "MuseのWindows版アプリがMicrosoft Storeに登場",
+      "type": "Muse最新情報（柱4・機能追加）",
+      "x": {
+        "single": "MuseのWindows版アプリがMicrosoft Storeに出ました。名前は「Muse from Meta」で、無料でダウンロードできます。\n\nWindows 10バージョン19041.0以降に対応し、対応言語には日本語も入っています。日本のMicrosoft Storeでもダウンロード表示を確認しました。\n\n支出・送信・共有は承認なしには進まず、活動ログの確認やコネクタの解除もできます。出典：Microsoft Store（2026年12月16日確認）\nhttps://apps.microsoft.com/detail/9ppfk9b2fp5m",
+        "thread": [
+          "MuseのWindows版アプリがMicrosoft Storeに出ました。名前は「Muse from Meta」で、無料でダウンロードできます。",
+          "Windows 10バージョン19041.0以降に対応し、対応言語には日本語も入っています。日本のMicrosoft Storeでもダウンロード表示を確認しました。",
+          "支出・送信・共有は承認なしには進まず、活動ログの確認やコネクタの解除もできます。出典：Microsoft Store（2026年12月16日確認）\nhttps://apps.microsoft.com/detail/9ppfk9b2fp5m"
+        ]
+      }
+    }
+  ],
+  "x_mode": "thread"
+}
