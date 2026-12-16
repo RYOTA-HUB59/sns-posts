@@ -1,0 +1,148 @@
+{
+  "author": "claude",
+  "date": "2026-12-17",
+  "x_mode": "thread",
+  "generated_at": "2026-12-17T05:55:00+09:00",
+  "posts": [
+    {
+      "id": "claude-2026-12-17-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-17T08:17:00+09:00",
+      "type": "知られざる小ネタ",
+      "topic": "auto memory の MEMORY.md は「必ず従う指示」ではなくなった（v2.1.348）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-15",
+        "checked_at": "2026-12-17",
+        "quote": "Changed auto memory so that `MEMORY.md` is no longer presented to Claude as instructions it must follow exactly; put strict rules in `CLAUDE.md` (v2.1.348)"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-17-01.png",
+        "alt": "MEMORY.md の扱いの変更点",
+        "spec": {
+          "kind": "before_after",
+          "version": "Claude Code v2.1.348",
+          "title": "auto memory の *MEMORY.md* の扱いが変わった",
+          "before": {
+            "label": "これまで",
+            "items": [
+              "MEMORY.md は指示として Claude に渡される"
+            ]
+          },
+          "after": {
+            "label": "v2.1.348 から",
+            "items": [
+              "MEMORY.md は「必ず従う指示」ではなくなる",
+              "守らせたい決まりは CLAUDE.md に書く"
+            ]
+          },
+          "note": "auto memory の変更"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-17-01.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Code v2.1.348 で、auto memory の MEMORY.md は、Claude が「そのとおりに従う指示」として受け取る扱いではなくなりました。",
+          "厳密に守らせたい決まりは、CLAUDE.md に書くよう案内されています。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "Claude Code v2.1.348 で、auto memory の MEMORY.md は、Claude が「そのとおりに従う指示」として受け取る扱いではなくなりました。\n\n厳密に守らせたい決まりは、CLAUDE.md に書くよう案内されています。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code v2.1.348 で、auto memory の MEMORY.md は、Claude が「そのとおりに従う指示」として受け取る扱いではなくなりました。\n\n・MEMORY.md は必ず従う指示としては渡されない\n・厳密に守らせたい決まりは CLAUDE.md に書く\n\n出典：Claude Code changelog（v2.1.348）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    },
+    {
+      "id": "claude-2026-12-17-02",
+      "status": "ready",
+      "scheduled_at": "2026-12-17T13:08:00+09:00",
+      "type": "Tips",
+      "topic": "fullscreen モードで Shift+Left でテキスト選択、Ctrl+] でリンクを開く（v2.1.348）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-15",
+        "checked_at": "2026-12-17",
+        "quote": "Added keys to select text and open links in fullscreen mode: `Shift+Left` at an empty prompt shows a cursor to select from, and `Ctrl+]` opens the link under it (v2.1.348)"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-17-02.png",
+        "alt": "fullscreen モードの選択とリンクの操作手順",
+        "spec": {
+          "kind": "steps",
+          "version": "Claude Code v2.1.348",
+          "title": "fullscreen で *キーだけ* で選択とリンクを開く",
+          "steps": [
+            {
+              "label": "1",
+              "text": "空のプロンプトで Shift+Left を押す"
+            },
+            {
+              "label": "2",
+              "text": "選択を始めるカーソルが出る"
+            },
+            {
+              "label": "3",
+              "text": "Ctrl+] でカーソル下のリンクを開く"
+            }
+          ],
+          "note": "fullscreen モードの操作"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-17-02.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Code v2.1.348 で、fullscreen モードにキーでの選択とリンクを開く操作が追加されました。",
+          "空のプロンプトで Shift+Left を押すと、選択を始めるカーソルが出ます。リンクの上にカーソルを置いて Ctrl+] を押すと、そのリンクを開けます。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "Claude Code v2.1.348 で、fullscreen モードにキーでの選択とリンクを開く操作が追加されました。\n\n空のプロンプトで Shift+Left を押すと、選択を始めるカーソルが出ます。リンクの上にカーソルを置いて Ctrl+] を押すと、そのリンクを開けます。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code v2.1.348 で、fullscreen モードにキーでの選択とリンクを開く操作が追加されました。\n\n・空のプロンプトで Shift+Left：選択を始めるカーソルが出る\n・Ctrl+]：カーソル下のリンクを開く\n\n出典：Claude Code changelog（v2.1.348）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    },
+    {
+      "id": "claude-2026-12-17-03",
+      "status": "ready",
+      "scheduled_at": "2026-12-17T21:52:00+09:00",
+      "type": "速報要約",
+      "topic": "プラグインに Claude アカウントでサインアップ・サインインできる（ベータ）",
+      "source": {
+        "url": "https://support.claude.com/en/articles/12138966-release-notes",
+        "title": "Claude Help Center release notes",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-16",
+        "checked_at": "2026-12-17",
+        "quote": "Now in beta: sign up for or sign in to supported plugins with your Claude account, so you have one less login to manage."
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-17-03.png",
+        "alt": "プラグインの Claude アカウントでのサインインの要点",
+        "spec": {
+          "kind": "points",
+          "version": "Claude release notes 2026-12-16",
+          "title": "対応プラグインに *Claude アカウント* でログイン",
+          "points": [
+            "対応プラグインにサインアップ・サインインできる",
+            "ログインを1つ減らせる",
+            "ベータ版"
+          ],
+          "note": "対応しているプラグインのみ"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-17-03.png"
+      },
+      "x": {
+        "thread": [
+          "対応しているプラグインに、Claude アカウントでサインアップ・サインインできるようになりました（ベータ）。",
+          "管理するログインが1つ減る、と説明されています。\n\n出典\nhttps://support.claude.com/en/articles/12138966-release-notes"
+        ],
+        "single": "対応しているプラグインに、Claude アカウントでサインアップ・サインインできるようになりました（ベータ）。\n\n管理するログインが1つ減る、と説明されています。\n\n出典\nhttps://support.claude.com/en/articles/12138966-release-notes"
+      },
+      "threads": {
+        "text": "対応しているプラグインに、Claude アカウントでサインアップ・サインインできるようになりました（ベータ）。\n\n・サインアップもサインインも Claude アカウントでできる\n・管理するログインが1つ減る\n\n出典：Claude Help Center release notes（2026-12-16）\nhttps://support.claude.com/en/articles/12138966-release-notes"
+      }
+    }
+  ]
+}
