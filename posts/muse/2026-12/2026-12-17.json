@@ -1,0 +1,40 @@
+{
+  "author": "muse",
+  "date": "2026-12-17",
+  "x_mode": "thread",
+  "generated_at": "2026-12-17T08:42:00+09:00",
+  "posts": [
+    {
+      "id": "muse-2026-12-17-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-17T11:51:00+09:00",
+      "type": "Muse最新情報（柱1・最新モデル）",
+      "topic": "Muse Video 2とMuse Image 2が登場",
+      "source": {
+        "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+        "title": "Tell Your Story With New Muse Image and Video Features",
+        "publisher": "Meta Newsroom",
+        "published_at": "2026-12-16",
+        "checked_at": "2026-12-17",
+        "quote": "Today, we’re introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2, our most capable models for creating and editing video and images. Muse Video 2 can generate individual clips up to 30 seconds long, with audio synchronized to what’s happening on screen.",
+        "note": "公式ページを2026-12-17に直接確認。Image 2がMuseとMeta AIの画像生成・編集を担うこと、Instagram・Edits・WhatsAppの制作機能が更新されることも同ページに記載。国・地域別の提供時期は書かれていないため、本文と図では日本で使えるとは書かず、日本での時期は未発表と明記した。"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/muse/2026-12/muse-2026-12-17-01.png",
+        "path": "images/muse/2026-12/muse-2026-12-17-01.png",
+        "alt": "Muse Video 2とMuse Image 2が登場した図。最長30秒の音声つき動画、画像生成・編集、Instagram・Edits・WhatsAppの更新が並んでいる"
+      },
+      "x": {
+        "thread": [
+          "Museに動画・画像の新しいモデル「Muse Video 2」と「Muse Image 2」が加わりました。Metaが12月16日に発表しました。",
+          "Video 2は、画面の動きに合った音声つきで最長30秒のクリップを作れます。複数の場面をつないで、長めの物語にもできます。",
+          "Image 2は画像生成・編集用で、Instagram・Edits・WhatsAppも更新されます。日本での時期は未発表です。出典：Meta Newsroom（12月16日）\nhttps://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+        ],
+        "single": "Museに動画・画像の新しいモデル「Muse Video 2」と「Muse Image 2」が加わりました。Metaが12月16日に発表しました。\n\nVideo 2は、画面の動きに合った音声つきで最長30秒のクリップを作れます。複数の場面をつないで、長めの物語にもできます。\n\nImage 2は画像生成・編集用で、Instagram・Edits・WhatsAppも更新されます。日本での時期は未発表です。出典：Meta Newsroom（12月16日）\nhttps://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+      },
+      "threads": {
+        "text": "Museに動画・画像の新しいモデル「Muse Video 2」と「Muse Image 2」が加わりました。Metaが12月16日に発表しました。\n\nVideo 2は、画面の動きに合った音声つきで最長30秒のクリップを作れます。複数の場面をつないで、長めの物語にもできます。\n\nImage 2は画像生成・編集用で、Instagram・Edits・WhatsAppも更新されます。日本での時期は未発表です。出典：Meta Newsroom（12月16日）\nhttps://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+      }
+    }
+  ]
+}
