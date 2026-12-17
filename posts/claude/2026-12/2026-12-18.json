@@ -1,0 +1,140 @@
+{
+  "author": "claude",
+  "date": "2026-12-18",
+  "x_mode": "thread",
+  "generated_at": "2026-12-18T05:55:00+09:00",
+  "posts": [
+    {
+      "id": "claude-2026-12-18-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-18T07:23:00+09:00",
+      "type": "Tips",
+      "topic": "Web 検索を実行するモデルを CLAUDE_CODE_WEB_SEARCH_MODEL で選べる（v2.1.349）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-16",
+        "checked_at": "2026-12-18",
+        "quote": "Added `CLAUDE_CODE_WEB_SEARCH_MODEL` to choose the model that runs web searches and summarizes the results (v2.1.349)"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-18-01.png",
+        "alt": "Web 検索のモデルを選ぶ環境変数",
+        "spec": {
+          "kind": "points",
+          "version": "Claude Code v2.1.349",
+          "title": "Web 検索のモデルを *環境変数* で選べる",
+          "points": [
+            "`CLAUDE_CODE_WEB_SEARCH_MODEL` を追加",
+            "Web 検索を実行するモデルを選べる",
+            "検索結果の要約もこのモデルが行う"
+          ],
+          "note": "v2.1.349 の追加"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-18-01.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Code v2.1.349 で、Web 検索を実行するモデルを選べる環境変数 CLAUDE_CODE_WEB_SEARCH_MODEL が追加されました。",
+          "選んだモデルは、検索の実行と、結果の要約を担当します。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "Claude Code v2.1.349 で、Web 検索を実行するモデルを選べる環境変数 CLAUDE_CODE_WEB_SEARCH_MODEL が追加されました。\n\n選んだモデルは、検索の実行と、結果の要約を担当します。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code v2.1.349 で、Web 検索を実行するモデルを選べる環境変数 CLAUDE_CODE_WEB_SEARCH_MODEL が追加されました。\n\n・Web 検索を実行するモデルを選べる\n・検索結果の要約もそのモデルが行う\n\n出典：Claude Code changelog（v2.1.349）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    },
+    {
+      "id": "claude-2026-12-18-02",
+      "status": "ready",
+      "scheduled_at": "2026-12-18T12:41:00+09:00",
+      "type": "知られざる小ネタ",
+      "topic": "同時に動くサブエージェントの既定の上限が20から64に（v2.1.349）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-16",
+        "checked_at": "2026-12-18",
+        "quote": "Changed the default limit on subagents running at once in a session from 20 to 64, or 32 with 4 GB of memory or less; set `CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS` to choose another (v2.1.349)"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-18-02.png",
+        "alt": "サブエージェント同時実行数の既定値の変更",
+        "spec": {
+          "kind": "before_after",
+          "version": "Claude Code v2.1.349",
+          "title": "同時に動く *サブエージェント* の上限が変わった",
+          "before": {
+            "label": "これまで",
+            "items": [
+              "同時に20まで"
+            ]
+          },
+          "after": {
+            "label": "v2.1.349 から",
+            "items": [
+              "既定は64",
+              "4GB以下のメモリは32",
+              "環境変数で変更できる"
+            ]
+          },
+          "note": "1セッションあたりの既定の上限"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-18-02.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Code v2.1.349 で、1つのセッションで同時に動かせるサブエージェント数の既定の上限が、20から64に変わりました。",
+          "メモリが4GB以下の環境では32です。別の数にしたいときは、CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS で選べます。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "Claude Code v2.1.349 で、1つのセッションで同時に動かせるサブエージェント数の既定の上限が、20から64に変わりました。\n\nメモリが4GB以下の環境では32です。別の数にしたいときは、CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS で選べます。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code v2.1.349 で、1つのセッションで同時に動かせるサブエージェント数の既定の上限が、20から64に変わりました。\n\n・メモリが4GB以下なら32\n・CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS で別の数を選べる\n\n出典：Claude Code changelog（v2.1.349）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    },
+    {
+      "id": "claude-2026-12-18-03",
+      "status": "ready",
+      "scheduled_at": "2026-12-18T21:07:00+09:00",
+      "type": "速報要約",
+      "topic": "Claude Platform プラグインが組み込まれ、Claude API のドキュメントを検索（v2.1.349）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-16",
+        "checked_at": "2026-12-18",
+        "quote": "Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in `/plugin` (v2.1.349)"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-18-03.png",
+        "alt": "Claude Platform プラグインの要点",
+        "spec": {
+          "kind": "points",
+          "version": "Claude Code v2.1.349",
+          "title": "組み込み *Claude Platform* プラグインが追加",
+          "points": [
+            "開発中に Claude API のドキュメントを検索",
+            "対象は Pro・Max・Ultra の対話型ターミナル",
+            "`/plugin` でオフにできる"
+          ],
+          "note": "v2.1.349 の追加"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-18-03.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Code v2.1.349 で、組み込みプラグイン Claude Platform が追加されました。開発しながら Claude API のドキュメントを検索します。",
+          "Pro・Max・Ultra の、対話型のターミナルセッションが対象です。オフにしたいときは /plugin でオフにできます。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "Claude Code v2.1.349 で、組み込みプラグイン Claude Platform が追加されました。開発しながら Claude API のドキュメントを検索します。\n\nPro・Max・Ultra の、対話型のターミナルセッションが対象です。オフにしたいときは /plugin でオフにできます。\n\n出典\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code v2.1.349 で、組み込みプラグイン Claude Platform が追加されました。\n\n・開発しながら Claude API のドキュメントを検索する\n・対象は Pro・Max・Ultra の対話型ターミナルセッション\n・オフにするときは /plugin\n\n出典：Claude Code changelog（v2.1.349）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    }
+  ]
+}
