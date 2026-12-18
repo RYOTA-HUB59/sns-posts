@@ -1,0 +1,40 @@
+{
+  "author": "muse",
+  "date": "2026-12-18",
+  "x_mode": "thread",
+  "generated_at": "2026-12-18T08:42:00+09:00",
+  "posts": [
+    {
+      "id": "muse-2026-12-18-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-18T11:49:00+09:00",
+      "type": "Muse最新情報（柱1・最新モデル）",
+      "topic": "Muse Realtime Voiceが開発者向けに公開、日本語を含む11言語",
+      "source": {
+        "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice",
+        "title": "Muse Realtime Voice: Give a voice to your agent",
+        "publisher": "Meta for Developers",
+        "published_at": "2026-12-17",
+        "checked_at": "2026-12-18",
+        "quote": "Today we're introducing Muse Realtime Voice, now available on Meta Model API. Choose from over 200 voices and 11 languages, and pay $0.02 per minute of session time plus reasoning tokens from delegation. 11 languages. English + French, German, Spanish, Portuguese, Italian, Mandarin, Japanese, Korean, Hindi, Malay.",
+        "note": "Meta AI Research「Introducing Muse Realtime Voice」（2026-12-17、https://research.meta.ai/blog/muse-realtime-voice）も直接確認。Museの音声を支えるモデルであること、LiveKit・Pipecatでも使えることは同ページに記載。"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/muse/2026-12/muse-2026-12-18-01.png",
+        "path": "images/muse/2026-12/muse-2026-12-18-01.png",
+        "alt": "Muse Realtime Voiceが開発者向けに公開された図。話しながら作業できること、料金が1分0.02ドルからであること、日本語を含む11言語に対応することが並んでいる"
+      },
+      "x": {
+        "thread": [
+          "Museの音声モデルが、開発者も使えるようになりました。Metaが12月17日に「Muse Realtime Voice」をMeta Model APIで公開しました。",
+          "話しながら、裏で別のエージェントが調べ物や作業を進められます。声は200種類以上、言語は日本語を含む11言語です。",
+          "料金は接続1分あたり0.02ドルで、考える作業の分は別にかかります。出典：Meta for Developers（12月17日）\nhttps://dev.meta.ai/resources/blog/introducing-muse-realtime-voice"
+        ],
+        "single": "Museの音声モデルが、開発者も使えるようになりました。Metaが12月17日に「Muse Realtime Voice」をMeta Model APIで公開しました。\n\n話しながら、裏で別のエージェントが調べ物や作業を進められます。声は200種類以上、言語は日本語を含む11言語です。\n\n料金は接続1分あたり0.02ドルで、考える作業の分は別にかかります。出典：Meta for Developers（12月17日）\nhttps://dev.meta.ai/resources/blog/introducing-muse-realtime-voice"
+      },
+      "threads": {
+        "text": "Museの音声モデルが、開発者も使えるようになりました。Metaが12月17日に「Muse Realtime Voice」をMeta Model APIで公開しました。\n\n話しながら、裏で別のエージェントが調べ物や作業を進められます。声は200種類以上、言語は日本語を含む11言語です。\n\n料金は接続1分あたり0.02ドルで、考える作業の分は別にかかります。出典：Meta for Developers（12月17日）\nhttps://dev.meta.ai/resources/blog/introducing-muse-realtime-voice"
+      }
+    }
+  ]
+}
