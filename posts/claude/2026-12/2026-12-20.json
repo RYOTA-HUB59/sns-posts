@@ -1,0 +1,129 @@
+{
+  "author": "claude",
+  "date": "2026-12-20",
+  "x_mode": "thread",
+  "generated_at": "2026-12-20T05:55:00+09:00",
+  "posts": [
+    {
+      "id": "claude-2026-12-20-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-20T07:27:00+09:00",
+      "type": "Tips",
+      "topic": "MCP ツールの1つの引数だけに deny・ask ルールを書ける（v2.1.352）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-17",
+        "checked_at": "2026-12-20",
+        "quote": "Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)` (v2.1.352)"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-20-01.png",
+        "alt": "MCP ツールの引数ごとの拒否・確認ルール",
+        "spec": {
+          "kind": "points",
+          "version": "Claude Code v2.1.352",
+          "title": "MCP ツールの *引数1つ* にルールを書ける",
+          "points": [
+            "settings ファイルの deny と ask が対象",
+            "例：`repo:acme*`"
+          ],
+          "note": "v2.1.352 の追加"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-20-01.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Code の MCP ツールの deny・ask ルールを、引数1つを対象に書けるようになりました（v2.1.352）。",
+          "settings ファイルに書けます。例：\nmcp__github__create_pull_request(repo:acme*)\n\n出典：Claude Code changelog\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "Claude Code の MCP ツールの deny・ask ルールを、引数1つを対象に書けるようになりました（v2.1.352）。\n\nsettings ファイルに書けます。例：\nmcp__github__create_pull_request(repo:acme*)\n\n出典：Claude Code changelog\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code の MCP ツールの deny・ask ルールを、引数1つを対象に書けるようになりました（v2.1.352）。\n\nsettings ファイルに書けます。\n例：mcp__github__create_pull_request(repo:acme*)\n\n出典：Claude Code changelog（v2.1.352）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    },
+    {
+      "id": "claude-2026-12-20-02",
+      "status": "ready",
+      "scheduled_at": "2026-12-20T13:18:00+09:00",
+      "type": "速報要約",
+      "topic": "/code-review --stack で積み重ねたブランチをまとめてレビュー（v2.1.352）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-17",
+        "checked_at": "2026-12-20",
+        "quote": "Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull request (v2.1.352)"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-20-02.png",
+        "alt": "code-review の --stack オプション",
+        "spec": {
+          "kind": "points",
+          "version": "Claude Code v2.1.352",
+          "title": "`--stack` で *まとめて* レビュー",
+          "points": [
+            "そのブランチと、積まれた先のブランチを1回で見る",
+            "指摘はブランチごとにまとまる",
+            "`--comment` なら各ブランチの PR に付く"
+          ],
+          "note": "v2.1.352 の追加"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-20-02.png"
+      },
+      "x": {
+        "thread": [
+          "/code-review --stack が追加されました（Claude Code v2.1.352）。あるブランチと、それが積まれているブランチを、1回でレビューできます。",
+          "指摘はブランチごとにまとまります。--comment を付けると、各指摘がそれぞれのブランチの PR に付きます。\n\n出典：Claude Code changelog\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "/code-review --stack が追加されました（Claude Code v2.1.352）。あるブランチと、それが積まれているブランチを、1回でレビューできます。\n\n指摘はブランチごとにまとまります。--comment を付けると、各指摘がそれぞれのブランチの PR に付きます。\n\n出典：Claude Code changelog\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "/code-review --stack が追加されました（Claude Code v2.1.352）。あるブランチと、それが積まれているブランチを、1回でレビューできます。\n\n指摘はブランチごとにまとまります。--comment を付けると、各指摘がそれぞれのブランチの PR に付きます。\n\n出典：Claude Code changelog（v2.1.352）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    },
+    {
+      "id": "claude-2026-12-20-03",
+      "status": "ready",
+      "scheduled_at": "2026-12-20T21:09:00+09:00",
+      "type": "速報要約",
+      "topic": "ブラウザ作業用にログインを保存でき、次回から Claude が自動でサインイン（ベータ）",
+      "source": {
+        "url": "https://support.claude.com/en/articles/12138966-release-notes",
+        "title": "Claude Help Center release notes",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-18",
+        "checked_at": "2026-12-20",
+        "quote": "Saved logins for Claude's browser tasks: You can now save a login once, and on later visits Claude's cloud browser can sign in to that site for you. (Beta)"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-20-03.png",
+        "alt": "ブラウザ作業のログイン保存",
+        "spec": {
+          "kind": "points",
+          "version": "Help Center 2026-12-18",
+          "title": "ブラウザ作業の *ログイン* を保存できる（ベータ）",
+          "points": [
+            "ログインを1回保存",
+            "次回から Claude のクラウドブラウザがサインインできる"
+          ],
+          "note": "Claude のクラウドブラウザ"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-20-03.png"
+      },
+      "x": {
+        "thread": [
+          "Claude にブラウザ作業を任せるとき、ログインを1回保存できるようになりました（ベータ）。",
+          "次にそのサイトを使うときは、Claude のクラウドブラウザが保存したログインでサインインできます。\n\n出典：Claude Help Center release notes\nhttps://support.claude.com/en/articles/12138966-release-notes"
+        ],
+        "single": "Claude にブラウザ作業を任せるとき、ログインを1回保存できるようになりました（ベータ）。\n\n次にそのサイトを使うときは、Claude のクラウドブラウザが保存したログインでサインインできます。\n\n出典：Claude Help Center release notes\nhttps://support.claude.com/en/articles/12138966-release-notes"
+      },
+      "threads": {
+        "text": "Claude にブラウザ作業を任せるとき、ログインを1回保存できるようになりました（ベータ）。\n\n次にそのサイトを使うときは、Claude のクラウドブラウザが保存したログインでサインインできます。\n\n出典：Claude Help Center release notes（2026-12-18）\nhttps://support.claude.com/en/articles/12138966-release-notes"
+      }
+    }
+  ]
+}
