@@ -1,0 +1,40 @@
+{
+  "author": "muse",
+  "date": "2026-12-20",
+  "x_mode": "thread",
+  "generated_at": "2026-12-20T08:42:00+09:00",
+  "posts": [
+    {
+      "id": "muse-2026-12-20-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-20T11:47:00+09:00",
+      "type": "Muse最新情報（柱1・最新モデル）",
+      "topic": "Muse Glimmer 1.5が公開、自分の端末で動かす約300億パラメータのモデル",
+      "source": {
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+        "title": "Muse Glimmer 1.5 Model Card",
+        "publisher": "Meta Superintelligence Labs",
+        "published_at": "2026-12-18",
+        "checked_at": "2026-12-20",
+        "quote": "Muse Glimmer 1.5 is a 30-billion-parameter causal language model with a dedicated perception encoder, designed for agentic workflows and coding, with an emphasis on efficient local deployment. Support for 1M+ tokens, strengthened by extended-context training, enables long-running coding and agent workflows. Natively supports image and video inputs for richer understanding and interaction. All artifacts are released under Apache 2.0. 4-bit quantized weights (2 variants): INT4 and NVFP4 weights, optimized for inference on 24/32 GB consumer hardware. The model has not been evaluated on all languages contained in the pre-training data.",
+        "note": "公式モデルカード（meta-models/Muse-Glimmer-1.5-30B）を2026-12-20に直接確認。カードのModel Release DateはDecember 2026、発表は2026-12-18。地域限定の記載はなく、重みをダウンロードして自分の端末で動かす形のため日本の利用者も対象。日本語での性能はカードで明言されていないため、本文では全言語で評価済みではない注意を入れた。Meta Researchの発表ページは取得できなかったため、出典は公式モデルカードにした。"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/muse/2026-12/muse-2026-12-20-01.png",
+        "path": "images/muse/2026-12/muse-2026-12-20-01.png",
+        "alt": "Muse Glimmer 1.5が公開された図。自分の端末で動かす約300億パラメータのモデルで、文字・画像・動画の入力と100万トークン超の文脈、Apache 2.0での重み公開が並んでいる"
+      },
+      "x": {
+        "thread": [
+          "Museの新しいローカルモデル「Muse Glimmer 1.5」が公開されました。自分の端末で動かすことを前提にした、約300億パラメータのモデルです。",
+          "文字・画像・動画を入力でき、文脈は100万トークン超です。エージェント作業やコーディング向けで、4ビット版は24/32GB級の家庭用ハードウェア向けに用意されています。",
+          "重みはApache 2.0で公開され、実行用エンジン「muse-inference」も出ています。全言語で評価済みではない点には注意が必要です。出典：Meta Superintelligence Labs（2026年12月）\nhttps://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        ],
+        "single": "Museの新しいローカルモデル「Muse Glimmer 1.5」が公開されました。自分の端末で動かすことを前提にした、約300億パラメータのモデルです。\n\n文字・画像・動画を入力でき、文脈は100万トークン超です。エージェント作業やコーディング向けで、4ビット版は24/32GB級の家庭用ハードウェア向けに用意されています。\n\n重みはApache 2.0で公開され、実行用エンジン「muse-inference」も出ています。全言語で評価済みではない点には注意が必要です。\n\n出典：Meta Superintelligence Labs「Muse Glimmer 1.5 Model Card」（2026年12月）\nhttps://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+      },
+      "threads": {
+        "text": "Museの新しいローカルモデル「Muse Glimmer 1.5」が公開されました。自分の端末で動かすことを前提にした、約300億パラメータのモデルです。\n\n文字・画像・動画を入力でき、文脈は100万トークン超です。エージェント作業やコーディング向けで、4ビット版は24/32GB級の家庭用ハードウェア向けに用意されています。\n\n重みはApache 2.0で公開され、実行用エンジン「muse-inference」も出ています。全言語で評価済みではない点には注意が必要です。\n\n出典：Meta Superintelligence Labs「Muse Glimmer 1.5 Model Card」（2026年12月）\nhttps://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+      }
+    }
+  ]
+}
