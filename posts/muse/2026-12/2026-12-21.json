@@ -1,0 +1,40 @@
+{
+  "author": "muse",
+  "date": "2026-12-21",
+  "x_mode": "thread",
+  "generated_at": "2026-12-21T08:42:00+09:00",
+  "posts": [
+    {
+      "id": "muse-2026-12-21-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-21T11:52:00+09:00",
+      "type": "Muse最新情報（柱2・コネクタの追加／柱3・安全設定）",
+      "topic": "MuseにInterestsコネクタ、興味の要約をInstagramやFacebookと共有",
+      "source": {
+        "url": "https://muse.ai/blog/muse-interests-connector",
+        "title": "Introducing the Muse Interests Connector",
+        "publisher": "Muse",
+        "published_at": "2026-12-18",
+        "checked_at": "2026-12-21",
+        "quote": "We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta’s other apps, including Instagram and Facebook. When the Interests connector is on, Muse will use what you’ve said in conversation to compile a summary of your interests and shopping preferences. Only that summary, not your entire conversation, is shared through the Interests connector with profiles in your Meta Account. Interests files are focused on tastes and preferences, and highly personal information is excluded. Interests is enabled for new users by default, but all users can choose to enable or disable Interests at any time. The connector is on for new Muse users with other profiles in their Meta Account. We will begin using it to personalize ads on Meta’s apps no earlier than March 31. Interests will be available in most regions.",
+        "note": "公式発表ページを2026-12-21に直接確認。ほとんどの地域で提供予定とあるが、日本が含まれるかは明言されていないため、本文と図では日本で使えるとは書かず未発表と明記した。3月31日の年は公式ページに書かれていないため、本文でも年を書いていない。"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/muse/2026-12/muse-2026-12-21-01.png",
+        "path": "images/muse/2026-12/muse-2026-12-21-01.png",
+        "alt": "MuseのInterestsコネクタの図。興味と買い物の好みの要約だけを共有すること、設定で要約を見て直したり共有を止めたりできること、他のプロフィールがある新規利用者は最初からオンで広告利用は3月31日以降であることが並んでいる"
+      },
+      "x": {
+        "thread": [
+          "Museに新しいコネクタ「Interests」が追加されます。会話から作った興味や買い物の好みの要約を、InstagramやFacebookと共有する仕組みです。",
+          "共有されるのは要約だけで、会話全体ではありません。個人的な情報は除かれ、要約は設定で見たり直したり、共有を止めたりできます。",
+          "他のプロフィールがある新規利用者は最初からオンです。広告への利用は3月31日より前には始めないとしています。ほとんどの地域で提供予定で、日本が含まれるかは未発表です。出典：Muse\nhttps://muse.ai/blog/muse-interests-connector"
+        ],
+        "single": "Museに新しいコネクタ「Interests」が追加されます。会話から作った興味や買い物の好みの要約を、InstagramやFacebookと共有する仕組みです。\n\n共有されるのは要約だけで、会話全体ではありません。個人的な情報は除かれ、要約は設定で見たり直したり、共有のルールを作ったり、切断して共有を止めたりできます。\n\nMetaアカウントに他のプロフィールがある新規利用者は、最初からオンです。いつでもオン・オフでき、広告のパーソナライズへの利用は3月31日より前には始めないとしています。ほとんどの地域で提供予定で、日本が含まれるかは公式発表では明言されていません。\n\n出典：Muse「Introducing the Muse Interests Connector」\nhttps://muse.ai/blog/muse-interests-connector"
+      },
+      "threads": {
+        "text": "Museに新しいコネクタ「Interests」が追加されます。会話から作った興味や買い物の好みの要約を、InstagramやFacebookと共有する仕組みです。\n\n共有されるのは要約だけで、会話全体ではありません。個人的な情報は除かれ、要約は設定で見たり直したり、共有のルールを作ったり、切断して共有を止めたりできます。\n\nMetaアカウントに他のプロフィールがある新規利用者は、最初からオンです。いつでもオン・オフでき、広告のパーソナライズへの利用は3月31日より前には始めないとしています。ほとんどの地域で提供予定で、日本が含まれるかは公式発表では明言されていません。\n\n出典：Muse「Introducing the Muse Interests Connector」\nhttps://muse.ai/blog/muse-interests-connector"
+      }
+    }
+  ]
+}
