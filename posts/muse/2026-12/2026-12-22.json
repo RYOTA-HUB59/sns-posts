@@ -1,0 +1,40 @@
+{
+  "author": "muse",
+  "date": "2026-12-22",
+  "x_mode": "thread",
+  "generated_at": "2026-12-22T08:38:00+09:00",
+  "posts": [
+    {
+      "id": "muse-2026-12-22-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-22T11:47:00+09:00",
+      "type": "Muse最新情報（柱4・機能追加／柱3・安全設定）",
+      "topic": "Muse Network発表、Muse同士で予定調整とスペース共有",
+      "source": {
+        "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+        "title": "Muse Network: Connect Your Muses and Get More Done Together",
+        "publisher": "Meta",
+        "published_at": "2026-12-21",
+        "checked_at": "2026-12-22",
+        "quote": "Today, we’re introducing Muse Network to let you connect your Muse with the Muses of people you trust, so they can take on more of that coordination: comparing calendars, relaying information, getting answers, and keeping everyone on the same page. We’re also making spaces shareable, so you’ll be able to collaborate on plans and explore your interests together. We’ve seen people build spaces for everything from shopping lists and trip planners to wedding and concert trackers. Build a shared shopping space with your family, with everyone’s wishlist, favorite finds, and deals to watch in one place. Spaces can be private or public and shared with anyone. You can also collaborate on and build spaces with the people you invite. When your Muse talks to another Muse, they communicate directly over an encrypted channel. You can follow their full conversation on the connection page in real-time, guiding and reviewing your Muse’s interactions along the way. You choose who to connect with and what your Muse can share. By default, your Muse coordinates shared plans and checks with you before sharing details beyond what you’ve allowed for that connection. Muse Network and shared spaces will be available everywhere Muse is.",
+        "note": "公式発表ページを2026-12-22に直接確認。Museが使えるすべての地域で提供予定とあるため日本にも関係する更新として扱い、本文では提供時期を断定せず提供予定と書いた。"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/muse/2026-12/muse-2026-12-22-01.png",
+        "path": "images/muse/2026-12/muse-2026-12-22-01.png",
+        "alt": "Muse Networkの図。Muse同士で予定のすり合わせや情報の受け渡しができること、家族の買い物リストや旅行計画などのスペースを招待した人と一緒に作れること、通信は暗号化され会話を確認でき相手ごとに共有範囲を決められることが並んでいる"
+      },
+      "x": {
+        "thread": [
+          "Muse同士をつなぐ「Muse Network」が発表されました。信頼できる相手のMuseと、カレンダーの確認や予定の調整を任せ合えます。",
+          "スペースも共有できるようになります。家族の買い物リストや旅行計画を、招待した人と一緒に作れます。",
+          "通信は暗号化され、会話は接続ページで確認できます。共有する範囲は自分で決められ、Museが使えるすべての地域で提供予定です。出典：Meta\nhttps://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+        ],
+        "single": "Muse同士をつなぐ「Muse Network」が発表されました。信頼できる相手のMuseと、カレンダーの確認や予定の調整を任せ合えます。\n\nスペースも共有できるようになります。家族の買い物リストや旅行計画を、招待した人と一緒に作れます。\n\n通信は暗号化され、会話は接続ページでその場で確認できます。つながる相手と共有する内容は自分で決められ、許可した範囲を超える情報は、共有の前に確認が入ります。Muse Networkと共有スペースは、Museが使えるすべての地域で提供予定です。\n\n出典：Meta「Muse Network: Connect Your Muses and Get More Done Together」\nhttps://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+      },
+      "threads": {
+        "text": "Muse同士をつなぐ「Muse Network」が発表されました。信頼できる相手のMuseと、カレンダーの確認や予定の調整を任せ合えます。\n\nスペースも共有できるようになります。家族の買い物リストや旅行計画を、招待した人と一緒に作れます。\n\n通信は暗号化され、会話は接続ページでその場で確認できます。つながる相手と共有する内容は自分で決められ、許可した範囲を超える情報は、共有の前に確認が入ります。Muse Networkと共有スペースは、Museが使えるすべての地域で提供予定です。\n\n出典：Meta「Muse Network: Connect Your Muses and Get More Done Together」\nhttps://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+      }
+    }
+  ]
+}
