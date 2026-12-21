@@ -1,0 +1,165 @@
+{
+  "author": "claude",
+  "date": "2026-12-22",
+  "x_mode": "thread",
+  "generated_at": "2026-12-22T05:55:00+09:00",
+  "posts": [
+    {
+      "id": "claude-2026-12-22-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-22T06:52:00+09:00",
+      "type": "速報要約",
+      "topic": "Claude Opus 5.6 と Sonnet 5.6 が登場、API の価格",
+      "source": {
+        "url": "https://docs.claude.com/en/release-notes/overview",
+        "title": "Claude Docs release notes",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-21",
+        "checked_at": "2026-12-22",
+        "quote": "We've launched Claude Opus 5.6 (`claude-opus-5-6`), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input and $20 USD per MTok of output. / We've launched Claude Sonnet 5.6 (`claude-sonnet-5-6`), built for well-scoped coding, agent, and enterprise workloads. It costs $2 USD per MTok of input and $10 USD per MTok of output."
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-22-01.png",
+        "alt": "Opus 5.6 と Sonnet 5.6 の用途と価格の比較表",
+        "spec": {
+          "kind": "table",
+          "version": "Docs release notes 2026-12-21",
+          "title": "Opus 5.6 と Sonnet 5.6 が *登場*",
+          "headers": [
+            "",
+            "Opus 5.6",
+            "Sonnet 5.6"
+          ],
+          "rows": [
+            [
+              "向いている用途",
+              "長時間の agentic coding・知的作業",
+              "範囲の決まった coding・agent"
+            ],
+            [
+              "入力 / MTok",
+              "$4",
+              "$2"
+            ],
+            [
+              "出力 / MTok",
+              "$20",
+              "$10"
+            ]
+          ],
+          "note": "Claude API のモデル名：claude-opus-5-6 / claude-sonnet-5-6"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-22-01.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Opus 5.6 と Claude Sonnet 5.6 が登場しました。Opus は長時間の agentic coding と知的作業向け、Sonnet は範囲の決まった coding・agent・企業向けの用途です。",
+          "API の価格は、MTok あたり、Opus 5.6 が入力 $4・出力 $20、Sonnet 5.6 が入力 $2・出力 $10 です。\n\n出典：Claude Docs release notes\nhttps://docs.claude.com/en/release-notes/overview"
+        ],
+        "single": "Claude Opus 5.6 と Claude Sonnet 5.6 が登場しました。Opus は長時間の agentic coding と知的作業向け、Sonnet は範囲の決まった coding・agent・企業向けの用途です。\n\nAPI の価格は、MTok あたり、Opus 5.6 が入力 $4・出力 $20、Sonnet 5.6 が入力 $2・出力 $10 です。\n\n出典：Claude Docs release notes\nhttps://docs.claude.com/en/release-notes/overview"
+      },
+      "threads": {
+        "text": "Claude Opus 5.6 と Claude Sonnet 5.6 が登場しました。\n\n・Opus 5.6（claude-opus-5-6）：長時間の agentic coding と知的作業向け。入力 $4・出力 $20（MTok あたり）\n・Sonnet 5.6（claude-sonnet-5-6）：範囲の決まった coding・agent・企業向けの用途。入力 $2・出力 $10（MTok あたり）\n\n出典：Claude Docs release notes（2026-12-21）\nhttps://docs.claude.com/en/release-notes/overview"
+      }
+    },
+    {
+      "id": "claude-2026-12-22-02",
+      "status": "ready",
+      "scheduled_at": "2026-12-22T12:41:00+09:00",
+      "type": "Tips",
+      "topic": "Sonnet 5.6 は thinking が常にオン、effort の既定は medium",
+      "source": {
+        "url": "https://docs.claude.com/en/release-notes/overview",
+        "title": "Claude Docs release notes",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-21",
+        "checked_at": "2026-12-22",
+        "quote": "On Claude Sonnet 5.6, thinking is always on and the default effort is `medium`. If you rely on Claude Sonnet 5.5's `high` default, test several levels and set one explicitly."
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-22-02.png",
+        "alt": "Sonnet 5.5 と 5.6 の effort 既定値の違い",
+        "spec": {
+          "kind": "before_after",
+          "version": "Claude Sonnet 5.6",
+          "title": "Sonnet 5.6 は *effort の既定* が変わる",
+          "before": {
+            "label": "Sonnet 5.5",
+            "items": [
+              "effort の既定は `high`"
+            ]
+          },
+          "after": {
+            "label": "Sonnet 5.6",
+            "items": [
+              "effort の既定は `medium`",
+              "thinking は常にオン"
+            ]
+          },
+          "note": "5.5 の `high` に頼る場合は明示的に指定"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-22-02.png"
+      },
+      "x": {
+        "thread": [
+          "Sonnet 5.6 は effort の既定が medium です。thinking は常にオンです。",
+          "Sonnet 5.5 の既定は high でした。それに頼っているなら、いくつかの effort を試して、明示的に指定してください。\n\n出典：Claude Docs release notes\nhttps://docs.claude.com/en/release-notes/overview"
+        ],
+        "single": "Sonnet 5.6 は effort の既定が medium です。thinking は常にオンです。\n\nSonnet 5.5 の既定は high でした。それに頼っているなら、いくつかの effort を試して、明示的に指定してください。\n\n出典：Claude Docs release notes\nhttps://docs.claude.com/en/release-notes/overview"
+      },
+      "threads": {
+        "text": "Sonnet 5.6 は effort の既定が medium で、thinking は常にオンです。\n\n・Sonnet 5.5 の既定は high\n・high に頼っているなら、いくつかの effort を試したうえで、明示的に指定する\n\n出典：Claude Docs release notes（2026-12-21）\nhttps://docs.claude.com/en/release-notes/overview"
+      }
+    },
+    {
+      "id": "claude-2026-12-22-03",
+      "status": "ready",
+      "scheduled_at": "2026-12-22T21:36:00+09:00",
+      "type": "速報要約",
+      "topic": "Claude 3D Builds が登場（ベータ）",
+      "source": {
+        "url": "https://support.claude.com/en/articles/12138966-release-notes",
+        "title": "Claude Help Center release notes",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-21",
+        "checked_at": "2026-12-22",
+        "quote": "Introducing Claude 3D Builds, now in beta: Describe an object you want to make, and Claude designs a 3D model you can refine, test, and build."
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-22-03.png",
+        "alt": "Claude 3D Builds の流れ",
+        "spec": {
+          "kind": "steps",
+          "version": "Help Center 2026-12-21",
+          "title": "*Claude 3D Builds*（ベータ）",
+          "steps": [
+            {
+              "label": "1",
+              "text": "作りたい物を言葉で伝える"
+            },
+            {
+              "label": "2",
+              "text": "Claude が3Dモデルを設計"
+            },
+            {
+              "label": "3",
+              "text": "直す・試す・作る"
+            }
+          ],
+          "note": "ベータで提供中"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-22-03.png"
+      },
+      "x": {
+        "thread": [
+          "Claude 3D Builds がベータで登場しました。作りたい物を言葉で伝えると、Claude が3Dモデルを設計します。",
+          "できたモデルは、直したり、試したり、作ったりできます。\n\n出典：Claude Help Center release notes\nhttps://support.claude.com/en/articles/12138966-release-notes"
+        ],
+        "single": "Claude 3D Builds がベータで登場しました。作りたい物を言葉で伝えると、Claude が3Dモデルを設計します。\n\nできたモデルは、直したり、試したり、作ったりできます。\n\n出典：Claude Help Center release notes\nhttps://support.claude.com/en/articles/12138966-release-notes"
+      },
+      "threads": {
+        "text": "Claude 3D Builds がベータで登場しました。\n\n作りたい物を言葉で伝えると、Claude が3Dモデルを設計します。できたモデルは、直したり、試したり、作ったりできます。\n\n出典：Claude Help Center release notes（2026-12-21）\nhttps://support.claude.com/en/articles/12138966-release-notes"
+      }
+    }
+  ]
+}
