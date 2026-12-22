@@ -1,0 +1,138 @@
+{
+  "author": "claude",
+  "date": "2026-12-23",
+  "x_mode": "thread",
+  "generated_at": "2026-12-23T05:55:00+09:00",
+  "posts": [
+    {
+      "id": "claude-2026-12-23-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-23T07:23:00+09:00",
+      "type": "Tips",
+      "topic": "Opus 5.6・Sonnet 5.6 は保存した effort が引き継がれない（v2.1.354）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-21",
+        "checked_at": "2026-12-23",
+        "quote": "2.1.354: Changed effort to start at medium on Opus 5.6 and Sonnet 5.6: a level or auto-compact window you saved for Opus 5.5 or Sonnet 5.5 doesn't carry over. Set it again with `/effort` or `/autocompact`"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-23-01.png",
+        "alt": "Opus 5.6 と Sonnet 5.6 の effort と auto-compact window の扱い",
+        "spec": {
+          "kind": "before_after",
+          "version": "Claude Code v2.1.354",
+          "title": "保存した effort は *引き継がれない*",
+          "before": {
+            "label": "5.5 向けに保存",
+            "items": [
+              "effort のレベル",
+              "auto-compact window"
+            ]
+          },
+          "after": {
+            "label": "Opus / Sonnet 5.6",
+            "items": [
+              "effort は `medium` で開始",
+              "5.5の保存値は不使用"
+            ]
+          },
+          "note": "`/effort` か `/autocompact` で設定し直す"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-23-01.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Code の Opus 5.6 と Sonnet 5.6 には、5.5 向けに保存した effort が引き継がれません。最初は medium です。",
+          "auto-compact window も引き継がれません。/effort か /autocompact で設定し直せます。\n\n出典：Claude Code changelog\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "Claude Code の Opus 5.6 と Sonnet 5.6 には、5.5 向けに保存した effort が引き継がれません。最初は medium です。\n\nauto-compact window も引き継がれません。/effort か /autocompact で設定し直せます。\n\n出典：Claude Code changelog\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code の Opus 5.6 と Sonnet 5.6 には、5.5 向けに保存した effort のレベルが引き継がれません。\n\n・effort は medium で始まる\n・保存した auto-compact window も引き継がれない\n・/effort か /autocompact で設定し直す\n\n5.5 で保存していた人は、5.6 にしたら一度見ておくと安心です。\n\n出典：Claude Code changelog（v2.1.354）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    },
+    {
+      "id": "claude-2026-12-23-02",
+      "status": "ready",
+      "scheduled_at": "2026-12-23T12:17:00+09:00",
+      "type": "速報要約",
+      "topic": "Claude の Project どうしがメッセージを送れるように（ベータ）",
+      "source": {
+        "url": "https://claude.com/changelog/projects-can-message-each-other",
+        "title": "Claude changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-22",
+        "checked_at": "2026-12-23",
+        "quote": "You can now let one project message your other projects, in beta on Pro, Max, and Ultra plans. The first time a project messages another project, you're asked for permission, with Allow once and Always allow options. You can turn off messaging for a project in its settings."
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-23-02.png",
+        "alt": "Project どうしのメッセージ機能の要点",
+        "spec": {
+          "kind": "points",
+          "version": "Claude changelog 2026-12-22",
+          "title": "Project どうしが *メッセージ*",
+          "points": [
+            "ある Project から別の Project へ",
+            "初回は許可を求められる",
+            "Pro・Max・Ultra でベータ"
+          ]
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-23-02.png"
+      },
+      "x": {
+        "thread": [
+          "Claude で、ある Project から自分の別の Project にメッセージを送れるようになりました（ベータ版、Pro・Max・Ultra）。",
+          "はじめて送るときは許可を求められ、「Allow once」か「Always allow」を選びます。Project の設定でオフにもできます。\n\n出典：Claude changelog\nhttps://claude.com/changelog/projects-can-message-each-other"
+        ],
+        "single": "Claude で、ある Project から自分の別の Project にメッセージを送れるようになりました（ベータ版、Pro・Max・Ultra）。\n\nはじめて送るときは許可を求められ、「Allow once」か「Always allow」を選びます。Project の設定でオフにもできます。\n\n出典：Claude changelog\nhttps://claude.com/changelog/projects-can-message-each-other"
+      },
+      "threads": {
+        "text": "Claude の Project どうしがメッセージを送れるようになりました。\n\nある Project から、自分の別の Project へ送る機能で、Pro、Max、Ultra プラン向けのベータ版です。はじめて送るときは許可を求められ、「Allow once」か「Always allow」を選びます。Project の設定で、メッセージ送信をオフにすることもできます。\n\n出典：Claude changelog（2026-12-22）\nhttps://claude.com/changelog/projects-can-message-each-other"
+      }
+    },
+    {
+      "id": "claude-2026-12-23-03",
+      "status": "ready",
+      "scheduled_at": "2026-12-23T20:52:00+09:00",
+      "type": "知られざる小ネタ",
+      "topic": "auto memory の MEMORY.md が読み込み上限を超えると警告（v2.1.354）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-21",
+        "checked_at": "2026-12-23",
+        "quote": "2.1.354: Added a start-up warning and a `/status` line when auto memory's `MEMORY.md` is over its 200-line or 25KB load limit"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-23-03.png",
+        "alt": "MEMORY.md が上限を超えたときの知らせ方",
+        "spec": {
+          "kind": "points",
+          "version": "Claude Code v2.1.354",
+          "title": "`MEMORY.md` の超過を *警告*",
+          "points": [
+            "読み込み上限は200行か25KB",
+            "起動時に警告が出る",
+            "`/status` にも表示"
+          ]
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-23-03.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Code が、auto memory の MEMORY.md の読み込み上限超えを警告するようになりました。",
+          "上限は200行か25KBです。警告は起動時に出て、/status でも1行で確認できます。\n\n出典：Claude Code changelog\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "Claude Code が、auto memory の MEMORY.md の読み込み上限超えを警告するようになりました。\n\n上限は200行か25KBです。警告は起動時に出て、/status でも1行で確認できます。\n\n出典：Claude Code changelog\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code が、auto memory の MEMORY.md の読み込み上限超えを警告するようになりました。\n\n・上限は200行か25KB\n・超えていると起動時に警告\n・/status にも1行表示\n\nMEMORY.md が長くなってきたと感じたら、起動したときの表示を見てください。\n\n出典：Claude Code changelog（v2.1.354）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    }
+  ]
+}
