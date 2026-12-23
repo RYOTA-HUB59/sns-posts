@@ -1,0 +1,137 @@
+{
+  "author": "claude",
+  "date": "2026-12-24",
+  "x_mode": "thread",
+  "generated_at": "2026-12-24T05:55:00+09:00",
+  "posts": [
+    {
+      "id": "claude-2026-12-24-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-24T08:08:00+09:00",
+      "type": "速報要約",
+      "topic": "コネクタで連携アプリへのファイル送信と保存が一般提供に",
+      "source": {
+        "url": "https://claude.com/changelog/files-now-work-with-connectors",
+        "title": "Claude changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-18",
+        "checked_at": "2026-12-24",
+        "quote": "You can now ask Claude to send a file to a connected app, or save a file the app offers, like putting a deck Claude made into your cloud storage. It works with directory connectors whose developers have added file support, and Claude asks before it sends the first file to each app. File transfers are generally available on the web, Claude Desktop, iOS, Android, and Claude Code, except Claude Code on the web. They're on for Pro, Max, and Ultra plans. On the Free plan, they work in chats only and are still rolling out. On Team and Enterprise plans, they stay off until an owner turns them on."
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-24-01.png",
+        "alt": "コネクタでのファイル送受信の要点",
+        "spec": {
+          "kind": "points",
+          "version": "Claude changelog 2026-12-18",
+          "title": "コネクタで *ファイル* をやりとり",
+          "points": [
+            "アプリへ送る・アプリから保存",
+            "対応したコネクタが対象",
+            "アプリごとに初回は確認"
+          ]
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-24-01.png"
+      },
+      "x": {
+        "thread": [
+          "Claude に頼むと、対応する連携アプリへのファイル送信と、アプリのファイルの保存ができるようになりました。",
+          "対象はファイル対応したディレクトリのコネクタ。各アプリへの初回送信前に確認あり。Pro・Max・Ultraはオン、Freeはチャットのみで順次展開、Team・Enterpriseは管理者がオンに。Web版Claude Codeは対象外。\n\n出典：Claude changelog\nhttps://claude.com/changelog/files-now-work-with-connectors"
+        ],
+        "single": "Claude に頼むと、対応する連携アプリへのファイル送信と、アプリのファイルの保存ができるようになりました。\n\n対象はファイル対応したディレクトリのコネクタ。各アプリへの初回送信前に確認あり。Pro・Max・Ultraはオン、Freeはチャットのみで順次展開、Team・Enterpriseは管理者がオンに。Web版Claude Codeは対象外。\n\n出典：Claude changelog\nhttps://claude.com/changelog/files-now-work-with-connectors"
+      },
+      "threads": {
+        "text": "Claude に頼むと、対応する連携アプリへファイルを送ったり、アプリのファイルを保存したりできるようになりました。\n\n・開発元がファイルに対応させたディレクトリのコネクタが対象\n・アプリごとに、初めて送る前は確認あり\n・Pro、Max、Ultra はオン\n・Free はチャットのみで順次展開中\n・Team、Enterprise は管理者がオンにするまで使えない\n・Web版の Claude Code は対象外\n\n出典：Claude changelog（2026-12-18）\nhttps://claude.com/changelog/files-now-work-with-connectors"
+      }
+    },
+    {
+      "id": "claude-2026-12-24-02",
+      "status": "ready",
+      "scheduled_at": "2026-12-24T13:23:00+09:00",
+      "type": "知られざる小ネタ",
+      "topic": "sandbox.filesystem.ask で許可するまで開けないパスを指定（v2.1.354）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-21",
+        "checked_at": "2026-12-24",
+        "quote": "2.1.354: Added `sandbox.filesystem.ask`: paths that sandboxed commands can't open until you allow them on a prompt"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-24-02.png",
+        "alt": "sandbox.filesystem.ask の要点",
+        "spec": {
+          "kind": "points",
+          "version": "Claude Code v2.1.354",
+          "title": "許可するまで *開けない* パス",
+          "points": [
+            "設定は `sandbox.filesystem.ask`",
+            "対象は sandbox 内のコマンド",
+            "許可するまで開けない"
+          ]
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-24-02.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Code で、指定したパスは許可するまで sandbox 内のコマンドが開けないようにできます。",
+          "設定名は sandbox.filesystem.ask です。確認画面で許可する形です（v2.1.354）。\n\n出典：Claude Code changelog\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "Claude Code で、指定したパスは許可するまで sandbox 内のコマンドが開けないようにできます。\n\n設定名は sandbox.filesystem.ask です。確認画面で許可する形です（v2.1.354）。\n\n出典：Claude Code changelog\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code で、sandbox 内のコマンドに勝手に開かせたくないパスを指定できるようになりました。\n\n・設定名は sandbox.filesystem.ask\n・対象は sandbox 内で動くコマンド\n・指定したパスは、確認画面で許可するまで開けない\n\n出典：Claude Code changelog（v2.1.354）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    },
+    {
+      "id": "claude-2026-12-24-03",
+      "status": "ready",
+      "scheduled_at": "2026-12-24T22:05:00+09:00",
+      "type": "Tips",
+      "topic": "ctrl+x d でブロックされたサイトやコマンドを拒否して次へ（v2.1.353）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-18",
+        "checked_at": "2026-12-24",
+        "quote": "2.1.353: Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-24-03.png",
+        "alt": "ctrl+x d の使い方",
+        "spec": {
+          "kind": "steps",
+          "version": "Claude Code v2.1.353",
+          "title": "`ctrl+x d` で *拒否して次へ*",
+          "steps": [
+            {
+              "label": "確認",
+              "text": "サイトやコマンドがブロック"
+            },
+            {
+              "label": "操作",
+              "text": "`ctrl+x d` を押す"
+            },
+            {
+              "label": "結果",
+              "text": "拒否して次の確認へ"
+            }
+          ]
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-24-03.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Code でサイトやコマンドがブロックされたら、ctrl+x d。拒否して次の確認へ進めます（v2.1.353で追加）。",
+          "ブロックされた対象を許可せずに、次のプロンプトへ移るためのキー操作です。\n\n出典：Claude Code changelog\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "Claude Code でサイトやコマンドがブロックされたら、ctrl+x d。拒否して次の確認へ進めます（v2.1.353で追加）。\n\nブロックされた対象を許可せずに、次のプロンプトへ移るためのキー操作です。\n\n出典：Claude Code changelog\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code に、ブロックされたサイトやコマンドを拒否して次の確認（プロンプト）へ進むキー操作 ctrl+x d が追加されました。\n\n許可せずに先へ進むためのキーです。v2.1.353 の変更内容に載っています。\n\n出典：Claude Code changelog（v2.1.353）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    }
+  ]
+}
