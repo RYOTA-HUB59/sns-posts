@@ -1,0 +1,140 @@
+{
+  "author": "claude",
+  "date": "2026-12-25",
+  "x_mode": "thread",
+  "generated_at": "2026-12-25T05:55:00+09:00",
+  "posts": [
+    {
+      "id": "claude-2026-12-25-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-25T07:56:00+09:00",
+      "type": "速報要約",
+      "topic": "auto mode は2027年2月16日からサーバー側の安全チェックが必須に",
+      "source": {
+        "url": "https://claude.com/changelog/auto-mode-changes-february-16",
+        "title": "Claude changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-18",
+        "checked_at": "2026-12-25",
+        "quote": "Starting February 16, 2027, auto mode will require server-side safety checks, and client-side checks will stop working. To keep using auto mode: Claude products: Update to Claude Code 2.1.345 or later and Claude Desktop 19.9903.1 or later. Gateways: If you use an LLM gateway or proxy, make sure it passes requests and responses through unchanged and routes them to a Claude model. Scripts and CI: Update Claude Code anywhere you run claude -p. Use Agent SDK 0.3.345 or later for TypeScript, or 0.2.192 or later for Python. For GitHub Actions, use @v1, or v1.0.298 or later. Self-hosted runners: Update to Claude Code 2.1.345 or later, and remove CLAUDE_CODE_AUTO_MODE_SERVER=0 so that actions aren't blocked. Otherwise, you may lose access to auto mode, and scripts, CI jobs, and runners may fail, in some cases without a clear error."
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-25-01.png",
+        "alt": "auto mode を使い続けるための確認点",
+        "spec": {
+          "kind": "points",
+          "version": "2027年2月16日から",
+          "title": "*auto mode* は更新が必要",
+          "points": [
+            "Claude Code 2.1.345以降",
+            "Desktop 19.9903.1以降",
+            "ゲートウェイは書き換えない",
+            "CIの `claude -p` も更新"
+          ]
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-25-01.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Code の auto mode は、2027年2月16日から更新などの対応が必要です。従来のクライアント側の安全チェックは動かなくなります。",
+          "必要なのは Claude Code 2.1.345以降、Desktop は19.9903.1以降。LLMゲートウェイ経由なら、中身を書き換えず Claude モデルへ届けているか確認してください。claude -p を使う CI なども更新対象です。\n\n出典：Claude changelog\nhttps://claude.com/changelog/auto-mode-changes-february-16"
+        ],
+        "single": "Claude Code の auto mode は、2027年2月16日から更新などの対応が必要です。従来のクライアント側の安全チェックは動かなくなります。\n\n必要なのは Claude Code 2.1.345以降、Desktop は19.9903.1以降。LLMゲートウェイ経由なら、中身を書き換えず Claude モデルへ届けているか確認してください。claude -p を使う CI なども更新対象です。\n\n出典：Claude changelog\nhttps://claude.com/changelog/auto-mode-changes-february-16"
+      },
+      "threads": {
+        "text": "Claude Code の auto mode は、2027年2月16日からサーバー側の安全チェックが必須になります。\n\n・Claude Code は2.1.345以降に更新\n・Claude Desktop は19.9903.1以降\n・LLMゲートウェイは中身を書き換えず、Claude モデルへ届ける\n・claude -p を使う CI なども更新\n・Agent SDK は TypeScript 0.3.345、Python 0.2.192 以降\n・GitHub Actions は @v1 か v1.0.298 以降\n・セルフホストランナーは更新し、CLAUDE_CODE_AUTO_MODE_SERVER=0 を外す\n\n対応しないと auto mode が使えなくなったり、スクリプトや CI が失敗したりする可能性があります。\n\n出典：Claude changelog\nhttps://claude.com/changelog/auto-mode-changes-february-16"
+      }
+    },
+    {
+      "id": "claude-2026-12-25-02",
+      "status": "ready",
+      "scheduled_at": "2026-12-25T13:44:00+09:00",
+      "type": "知られざる小ネタ",
+      "topic": "Claude Code の実験機能 advisor は2027年1月5日からオフに",
+      "source": {
+        "url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+        "title": "Claude changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-21",
+        "checked_at": "2026-12-25",
+        "quote": "Starting January 5, 2027, the experimental advisor feature turns off in the Claude Code CLI, Claude Desktop, and VS Code when you use Claude Code through Anthropic's own API and apps, except Claude Enterprise in AWS Marketplace. If you still want a second opinion from a stronger model, you can ask Claude to use a subagent with that model. For now, you can turn the advisor back on with an environment variable. When it's on, advisor calls count toward your plan's usage limits or are billed, depending on your plan and the advisor model."
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-25-02.png",
+        "alt": "advisor がオフになる前と後",
+        "spec": {
+          "kind": "before_after",
+          "version": "2027年1月5日から",
+          "title": "*advisor* はオフに",
+          "before": {
+            "label": "これまで",
+            "items": [
+              "advisor を使える"
+            ]
+          },
+          "after": {
+            "label": "1月5日から",
+            "items": [
+              "オフになる",
+              "意見はsubagentで",
+              "当面は環境変数で戻せる"
+            ]
+          },
+          "note": "Anthropic経由の場合（一部除く）"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-25-02.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Code の実験機能 advisor は、Anthropic の API・アプリ経由だと2027年1月5日からオフになります。強いモデルの意見は、そのモデルの subagent を使うよう頼めば聞けます。",
+          "対象は CLI、Desktop、VS Code（AWS Marketplace の Claude Enterprise は除く）。当面は環境変数で戻せますが、呼び出しは利用上限に数えられるか課金されます。\n\n出典：Claude changelog\nhttps://claude.com/changelog/claude-code-advisor-turns-off-by-default"
+        ],
+        "single": "Claude Code の実験機能 advisor は、Anthropic の API・アプリ経由だと2027年1月5日からオフになります。強いモデルの意見は、そのモデルの subagent を使うよう頼めば聞けます。\n\n対象は CLI、Desktop、VS Code（AWS Marketplace の Claude Enterprise は除く）。当面は環境変数で戻せますが、呼び出しは利用上限に数えられるか課金されます。\n\n出典：Claude changelog\nhttps://claude.com/changelog/claude-code-advisor-turns-off-by-default"
+      },
+      "threads": {
+        "text": "Claude Code の実験機能 advisor は、2027年1月5日からオフになります。\n\n・対象は CLI、Claude Desktop、VS Code\n・Anthropic の API・アプリ経由で使う場合（AWS Marketplace の Claude Enterprise は除く）\n・強いモデルの意見がほしいときは、そのモデルの subagent を使うよう Claude に頼める\n・当面は環境変数で戻せる（利用上限に数えられるか課金）\n\n出典：Claude changelog\nhttps://claude.com/changelog/claude-code-advisor-turns-off-by-default"
+      }
+    },
+    {
+      "id": "claude-2026-12-25-03",
+      "status": "ready",
+      "scheduled_at": "2026-12-25T20:52:00+09:00",
+      "type": "Tips",
+      "topic": "auto mode が settings の拒否ルールを Claude に見せる（v2.1.353）",
+      "source": {
+        "url": "https://code.claude.com/docs/en/changelog",
+        "title": "Claude Code changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-18",
+        "checked_at": "2026-12-25",
+        "quote": "2.1.353: Changed auto mode to show Claude the block rules from your settings (`permissions.deny`, `autoMode.soft_deny`, `autoMode.hard_deny`), on every provider, so it runs into them less often"
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-25-03.png",
+        "alt": "auto mode の拒否ルールの扱い",
+        "spec": {
+          "kind": "points",
+          "version": "Claude Code v2.1.353",
+          "title": "拒否ルールが *Claudeにも見える*",
+          "points": [
+            "`permissions.deny`",
+            "`autoMode.soft_deny`",
+            "`autoMode.hard_deny`"
+          ],
+          "note": "ルールにぶつかる回数を減らすため"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-25-03.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Code の auto mode が、設定に書いた拒否ルールを Claude にも見せるようになりました。ルールにぶつかる回数を減らすためです（v2.1.353）。",
+          "対象は permissions.deny、autoMode.soft_deny、autoMode.hard_deny。どのプロバイダーでも同じです。\n\n出典：Claude Code changelog\nhttps://code.claude.com/docs/en/changelog"
+        ],
+        "single": "Claude Code の auto mode が、設定に書いた拒否ルールを Claude にも見せるようになりました。ルールにぶつかる回数を減らすためです（v2.1.353）。\n\n対象は permissions.deny、autoMode.soft_deny、autoMode.hard_deny。どのプロバイダーでも同じです。\n\n出典：Claude Code changelog\nhttps://code.claude.com/docs/en/changelog"
+      },
+      "threads": {
+        "text": "Claude Code の auto mode が、設定に書いた拒否ルールを Claude にも見せるようになりました。\n\n・permissions.deny\n・autoMode.soft_deny\n・autoMode.hard_deny\n\n先にルールがわかるので、引っかかる回数を減らせる、という変更です。どのプロバイダーでも有効です。\n\n出典：Claude Code changelog（v2.1.353）\nhttps://code.claude.com/docs/en/changelog"
+      }
+    }
+  ]
+}
