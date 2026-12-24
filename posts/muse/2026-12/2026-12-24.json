@@ -1,0 +1,39 @@
+{
+  "author": "muse",
+  "date": "2026-12-24",
+  "x_mode": "thread",
+  "generated_at": "2026-12-24T08:37:00+09:00",
+  "posts": [
+    {
+      "id": "muse-2026-12-24-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-24T11:52:00+09:00",
+      "type": "Muse最新情報（柱2・コネクタの追加）",
+      "topic": "Museと国内7サービス（freee・HIS・NEWT・STORES・TimeTree・アソビュー！・一休.com）の連携発表",
+      "source": {
+        "url": "https://about.fb.com/ja/news/2026/12/meet-your-muse-and-new-connectors/",
+        "title": "日本初、Museのポップアップイベント「Meet your Muse」が本日開始、国内で新たに7社との連携も発表",
+        "publisher": "Meta",
+        "published_at": "2026-12-23",
+        "checked_at": "2026-12-24",
+        "quote": "また、利用者が普段使っているサービスとMuseをつなぐことで、ショッピングや旅行、日々の予定管理など、より幅広い場面で役立つ体験を提供していきたいと考えています。「メルカリ」、「マネーフォワード ME」、「チケットぴあ」とのこれまでの連携に加え、新たに「freee会計」をはじめとしたfreee社の各種プロダクト、「HIS」、「NEWT」、「STORES」、「TimeTree」、「アソビュー！」、「一休.com」との連携を発表し、順次連携を進めて参ります。",
+        "note": "公式発表ページを2026-12-24に直接確認。連携は発表段階で順次進めるとあるため、本文では使えるようになったとは書かず発表と書いた。"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/muse/2026-12/muse-2026-12-24-01.png",
+        "path": "images/muse/2026-12/muse-2026-12-24-01.png",
+        "alt": "Museと国内7サービスの連携発表の図。新規はfreee会計などfreeeの各種プロダクト、HIS、NEWT、STORES、TimeTree、アソビュー！、一休.com。これまでの連携はメルカリ、マネーフォワード ME、チケットぴあ。ショッピングや旅行、日々の予定管理など幅広い場面への広がりが並んでいる"
+      },
+      "x": {
+        "thread": [
+          "Museと国内7サービスの連携が発表されました。freee会計などfreeeの各種プロダクト、HIS、NEWT、STORES、TimeTree、アソビュー！、一休.comです。",
+          "メルカリ、マネーフォワード ME、チケットぴあとのこれまでの連携に加わる形で、順次連携を進めるとのことです。ショッピングや旅行、日々の予定管理など、より幅広い場面での活用が見込まれています。出典：Meta\nhttps://about.fb.com/ja/news/2026/12/meet-your-muse-and-new-connectors/"
+        ],
+        "single": "Museと国内7サービスの連携が発表されました。freee会計などfreeeの各種プロダクト、HIS、NEWT、STORES、TimeTree、アソビュー！、一休.comです。\n\nメルカリ、マネーフォワード ME、チケットぴあとのこれまでの連携に加わる形で、順次連携を進めるとのことです。ショッピングや旅行、日々の予定管理など、より幅広い場面での活用が見込まれています。\n\n出典：Meta「日本初、Museのポップアップイベント「Meet your Muse」が本日開始、国内で新たに7社との連携も発表」\nhttps://about.fb.com/ja/news/2026/12/meet-your-muse-and-new-connectors/"
+      },
+      "threads": {
+        "text": "Museと国内7サービスの連携が発表されました。freee会計などfreeeの各種プロダクト、HIS、NEWT、STORES、TimeTree、アソビュー！、一休.comです。\n\nメルカリ、マネーフォワード ME、チケットぴあとのこれまでの連携に加わる形で、順次連携を進めるとのことです。ショッピングや旅行、日々の予定管理など、より幅広い場面での活用が見込まれています。\n\n出典：Meta「日本初、Museのポップアップイベント「Meet your Muse」が本日開始、国内で新たに7社との連携も発表」\nhttps://about.fb.com/ja/news/2026/12/meet-your-muse-and-new-connectors/"
+      }
+    }
+  ]
+}
