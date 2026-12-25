@@ -1,0 +1,90 @@
+{
+  "author": "claude",
+  "date": "2026-12-26",
+  "x_mode": "thread",
+  "generated_at": "2026-12-26T05:55:00+09:00",
+  "posts": [
+    {
+      "id": "claude-2026-12-26-01",
+      "status": "ready",
+      "scheduled_at": "2026-12-26T12:28:00+09:00",
+      "type": "速報要約",
+      "topic": "新モデルの structured outputs はまれにスキーマ不一致で止まる（schema_enforcement_failed）",
+      "source": {
+        "url": "https://docs.claude.com/en/release-notes/overview",
+        "title": "Claude Docs release notes",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-21",
+        "checked_at": "2026-12-26",
+        "quote": "In rare cases on models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason `schema_enforcement_failed`. It means that the output didn’t match your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see Troubleshooting structured outputs and Nonstandard keywords."
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-26-01.png",
+        "alt": "モデルを切り替える前の対応",
+        "spec": {
+          "kind": "points",
+          "version": "Claude API",
+          "title": "structured outputs が *止まる* 場合",
+          "points": [
+            "`schema_enforcement_failed`",
+            "この stop reason をコードで処理",
+            "SDK を更新"
+          ],
+          "note": "Claude 5.5より後のモデルで、まれに発生"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-26-01.png"
+      },
+      "x": {
+        "thread": [
+          "Claude API の structured outputs は、Claude 5.5より後のモデルだと、まれに出力がスキーマに合わないまま止まることがあります。strict tool calls も同じです。",
+          "そのときの stop reason は schema_enforcement_failed です。モデルを切り替える前に、この値が返ったときの処理をコードに入れて、SDK も更新してください。\n\n出典：Claude Docs release notes\nhttps://docs.claude.com/en/release-notes/overview"
+        ],
+        "single": "Claude API の structured outputs は、Claude 5.5より後のモデルだと、まれに出力がスキーマに合わないまま止まることがあります。strict tool calls も同じです。\n\nそのときの stop reason は schema_enforcement_failed です。モデルを切り替える前に、この値が返ったときの処理をコードに入れて、SDK も更新してください。\n\n出典：Claude Docs release notes\nhttps://docs.claude.com/en/release-notes/overview"
+      },
+      "threads": {
+        "text": "Claude 5.5より後のモデルでは、structured outputs がまれにスキーマに合わず止まることがあります。\n\n・strict tool calls も対象\n・新しい stop reason「schema_enforcement_failed」で止まる\n・モデルを切り替える前に、この値が返ったときの処理を入れる\n・SDK も更新する\n\n出典：Claude Docs release notes\nhttps://docs.claude.com/en/release-notes/overview"
+      }
+    },
+    {
+      "id": "claude-2026-12-26-02",
+      "status": "ready",
+      "scheduled_at": "2026-12-26T21:36:00+09:00",
+      "type": "Tips",
+      "topic": "Claude Duet で使うモデルと effort を設定で選べる",
+      "source": {
+        "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
+        "title": "Claude changelog",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-21",
+        "checked_at": "2026-12-26",
+        "quote": "You can now choose a model and an effort level for Claude Duet in Settings, and your choice applies to chat and tasks you start. Choosing a model and effort level is available on Pro, Max, and Ultra plans and, when your organization's settings allow it, on Team plans. The models you see depend on your plan and your organization's settings."
+      },
+      "image": {
+        "path": "images/claude/2026-12/claude-2026-12-26-02.png",
+        "alt": "Claude Duet のモデル選択の要点",
+        "spec": {
+          "kind": "points",
+          "version": "Claude Duet",
+          "title": "*モデル* と *effort* を選べる",
+          "points": [
+            "Settings で選ぶ",
+            "始めるチャットとタスクに適用",
+            "Pro・Max・Ultra"
+          ],
+          "note": "Team は組織の設定で許可された場合"
+        },
+        "url": "https://raw.githubusercontent.com/RYOTA-HUB59/sns-posts/main/images/claude/2026-12/claude-2026-12-26-02.png"
+      },
+      "x": {
+        "thread": [
+          "Claude Duet で、使うモデルと effort を Settings から選べるようになりました。選んだ内容は、チャットと自分で始めるタスクに適用されます。",
+          "使えるのは Pro・Max・Ultra プラン。Team プランは組織の設定で許可されている場合です。表示されるモデルはプランと組織の設定で変わります。\n\n出典：Claude changelog\nhttps://claude.com/changelog/choose-claude-duet-model-on-more-plans"
+        ],
+        "single": "Claude Duet で、使うモデルと effort を Settings から選べるようになりました。選んだ内容は、チャットと自分で始めるタスクに適用されます。\n\n使えるのは Pro・Max・Ultra プラン。Team プランは組織の設定で許可されている場合です。表示されるモデルはプランと組織の設定で変わります。\n\n出典：Claude changelog\nhttps://claude.com/changelog/choose-claude-duet-model-on-more-plans"
+      },
+      "threads": {
+        "text": "Claude Duet で、使うモデルと effort を選べるようになりました。\n\n・Settings で選ぶ\n・チャットと、自分で始めるタスクに適用\n・Pro・Max・Ultra プランで利用可能\n・Team プランは、組織の設定で許可されている場合\n・表示されるモデルは、プランと組織の設定で変わる\n\n出典：Claude changelog\nhttps://claude.com/changelog/choose-claude-duet-model-on-more-plans"
+      }
+    }
+  ]
+}
